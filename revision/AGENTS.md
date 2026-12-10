@@ -2,7 +2,7 @@
 
 ## Alcance editorial
 
-Redactar en español para quienes atienden al adulto en urgencias. Usar los ocho capítulos como guion, en su orden. Mantener sin cambios los Markdown preexistentes y la autoría vacía tanto en la portada como en los metadatos. La revisión es un manuscrito nuevo. El índice y el registro de fuentes de los apuntes documentan las decisiones clínicas.
+Redactar en español para quienes atienden al adulto en urgencias. Usar los ocho capítulos como guion, en su orden. Mantener sin cambios los Markdown preexistentes y la autoría vacía tanto en la portada como en los metadatos. Tomar el Word 0.6 de meningitis bacteriana como documento base: conservar el recorrido de sus once apartados y documentar la correspondencia con sus ocho tablas. Desarrollar los otros siete capítulos con esa profundidad práctica, adaptando el guion a cada síndrome. Llevar las correcciones cotejadas al manuscrito y dejar su trazabilidad en el informe.
 
 ## Verificación y fuentes
 
@@ -17,6 +17,6 @@ Consultar a Claude Code exclusivamente para el estilo visual y la experiencia de
 
 ## Edición LaTeX
 
-El archivo principal es manuscrito.tex. Mantener las secciones de introducción, métodos, cuerpo clínico ordenado del 1 al 8 y conclusiones. Usar párrafos narrativos y reservar las tablas para decisiones que se beneficien de una comparación. Numerar las referencias por primera aparición y mantener los registros editables en bibliografia.bib. Se incluye el estilo original Vancouver de BibTeX para que la compilación sea reproducible.
+Mantener una maqueta única en `manuscrito.tex`: portada con crédito de la lámina de Vesalio, índice con enlaces y páginas, apertura y sumario por capítulo, tablas con cabecera repetida y bibliografía común. Para compilar deben estar junto al manuscrito `lamina606.png`, `bibliografia.bib` y `vancouver.bst`. Mantener las secciones de introducción, métodos, cuerpo clínico ordenado del 1 al 8 y conclusiones. Usar párrafos narrativos y reservar las tablas para decisiones que se beneficien de una comparación. Numerar las referencias por primera aparición y mantener los registros editables en bibliografia.bib. Se incluye el estilo original Vancouver de BibTeX para que la compilación sea reproducible.
 
 Desde esta carpeta, compilar con `latexmk -pdf -interaction=nonstopmode -halt-on-error manuscrito.tex`. Revisar las citas y remisiones en el registro final y en el PDF, las tablas a tamaño de lectura y los márgenes de todas las páginas. Guardar aquí el PDF y los fuentes necesarios. Comprobar el contenido de los Markdown originales mediante SHA-256 antes y después.
