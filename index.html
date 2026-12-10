@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#E4002B">
+  <meta name="description" content="Meningitis bacteriana aguda del adulto. Apuntes de Juan Arenas: clínica, diagnóstico, tratamiento y seguimiento. Edición web del documento 0.5.1.">
+  <title>Meningitis bacteriana · Juan Arenas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23E4002B'/%3E%3Cpath d='M16 46V18h8l8 16 8-16h8v28h-8V32l-8 15-8-15v14z' fill='white'/%3E%3C/svg%3E">
+  <style>
+    :root{--red:#E4002B;--ink:#161616;--paper:#fff;--soft:#F7F7F8;--muted:#626267;--line:#dcdcdf;--font:"Helvetica Neue",Helvetica,Arial,sans-serif;--page:1440px;--gutter:clamp(20px,4.5vw,76px)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:auto;scroll-padding-top:0}
+    body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+    button,input,select{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    a{color:inherit;text-underline-offset:4px}
+    button{cursor:pointer}
+    button:disabled{cursor:default}
+    button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--red);outline-offset:5px}
+    ::selection{background:var(--red);color:white}
+    svg{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;flex-shrink:0}
+    [hidden]{display:none!important}
+    .wrap{width:min(100%,var(--page));margin-inline:auto;padding-inline:var(--gutter)}
+    .skip-link{position:fixed;left:20px;top:-100px;z-index:100;background:white;padding:12px 20px;border:2px solid var(--red)}
+    .skip-link:focus{top:12px}
+    .topbar{position:sticky;top:0;z-index:20;background:white;border-bottom:1px solid var(--ink)}
+    .topbar-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;gap:13px;align-items:center;text-decoration:none;line-height:1.05}
+    .brand-mark{width:29px;height:29px;background:var(--red);position:relative}
+    .brand-mark:after{content:"";position:absolute;right:0;bottom:0;width:13px;height:13px;background:white;border-top:3px solid white;border-left:3px solid white}
+    .brand strong{font-size:23px;letter-spacing:-1px}
+    .brand small{display:block;font-size:10px;text-transform:uppercase;letter-spacing:1.25px;margin-top:5px}
+    .header-actions{display:flex;align-items:center;gap:28px}
+    .header-link{font-size:13px;text-decoration:none}
+    .header-link:hover{color:var(--red)}
+    .search-open{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:white;padding:8px 12px;font-size:13px}
+    .search-open:hover{border-color:var(--ink)}
+    .search-open kbd{font:11px var(--font);color:var(--muted);border-left:1px solid var(--line);padding-left:12px;margin-left:16px}
+    .progress{height:3px;background:var(--red);position:absolute;left:0;bottom:-2px;width:100%;transform:scaleX(0);transform-origin:left;transition:transform .1s linear}
+    .hero{padding-top:36px}
+    .eyebrow{font-size:11px;font-weight:600;line-height:1.4;letter-spacing:1.5px;text-transform:uppercase}
+    .hero-meta{display:flex;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);padding-bottom:19px}
+    .hero-meta .edition{display:flex;align-items:center;gap:9px;color:var(--muted);font-size:12px;letter-spacing:.3px}
+    .edition:before{content:"";width:6px;height:6px;background:var(--red)}
+    .hero-layout{display:grid;grid-template-columns:minmax(0,1fr) 238px;gap:44px;padding:42px 0 38px}
+    .hero-copy{min-width:0;align-self:center}
+    h1{font-size:clamp(58px,7.65vw,110px);font-weight:600;line-height:.91;letter-spacing:-.075em;margin:0 0 26px}
+    h1 span{display:block}
+    h1 .red{color:var(--red)}
+    .hero-deck{font-size:clamp(20px,2vw,28px);letter-spacing:-.65px;line-height:1.2;margin:0 0 23px}
+    .hero-description{max-width:495px;font-size:15px;color:var(--muted);line-height:1.6;margin:0 0 27px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:25px;min-height:46px;padding:10px 17px;border:1px solid var(--ink);font-size:13px;font-weight:500;text-decoration:none;background:white;color:var(--ink);transition:background .15s,color .15s}
+    .button.primary{background:var(--ink);color:white}
+    .button:hover{background:var(--red);color:white;border-color:var(--red)}
+    .cover-panel{background:var(--red);color:white;display:flex;flex-direction:column;justify-content:space-between;min-height:378px;padding:24px;overflow:hidden}
+    .cover-panel .eyebrow{font-size:10px;letter-spacing:1.4px;max-width:145px}
+    .cover-number{font-size:180px;line-height:.9;font-weight:600;letter-spacing:-.105em;margin-left:-11px;margin-block:30px 20px;font-variant-numeric:tabular-nums}
+    .cover-bottom{border-top:1px solid rgba(255,255,255,.6);padding-top:15px;display:flex;justify-content:space-between;align-items:end;font-size:12px;line-height:1.5}
+    .cover-bottom svg{width:29px;height:29px;stroke-width:1}
+    .hero-footer{display:flex;justify-content:space-between;gap:18px;padding:17px 0 25px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+    .hero-footer strong{font-weight:500;color:var(--ink)}
+    .quick-nav{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+    .quick-link{padding:23px 25px 24px 0;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:17px;text-decoration:none;transition:color .15s}
+    .quick-link+.quick-link{padding-left:25px;border-left:1px solid var(--line)}
+    .quick-link:hover{color:var(--red)}
+    .quick-number{font-size:36px;font-weight:500;letter-spacing:-2px;line-height:1;color:var(--red)}
+    .quick-link small{display:block;font-size:10px;color:var(--muted);letter-spacing:.6px;margin-bottom:4px;text-transform:uppercase}
+    .quick-link strong{display:block;font-size:15px;line-height:1.25;font-weight:500}
+    .document-note{padding:18px 0 0;font-size:12px;color:var(--muted)}
+    .document-note p{margin:0;max-width:850px}
+    .reader{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(35px,5vw,76px);padding-top:54px;align-items:start}
+    #contenido{scroll-margin-top:100px}
+    .sidebar{position:sticky;top:105px;max-height:calc(100dvh - 135px);overflow:auto;padding:0 18px 16px 0;scrollbar-width:thin}
+    .sidebar-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}
+    .sidebar-heading span:last-child{font-size:11px;color:var(--muted)}
+    .toc{display:flex;flex-direction:column}
+    .toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-top:1px solid var(--line);text-decoration:none;font-size:12px;line-height:1.45;transition:color .15s}
+    .toc a:hover,.toc a[aria-current="location"]{color:var(--red)}
+    .toc a[aria-current="location"]{font-weight:600}
+    .toc-number{width:20px;flex-shrink:0;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+    .toc a[aria-current="location"] .toc-number{color:var(--red)}
+    .sidebar-footer{border-top:1px solid var(--ink);margin-top:20px;padding-top:18px;font-size:11px;color:var(--muted)}
+    .sidebar-footer a{display:inline-flex;gap:10px;align-items:center;color:var(--ink);margin-top:8px}
+    .sidebar-footer svg{width:14px;height:14px}
+    .mobile-index{display:none}
+    .article{min-width:0;max-width:920px}
+    .chapter{margin-bottom:64px;scroll-margin-top:105px}
+    .chapter-heading{border-top:3px solid var(--ink);padding-top:22px;margin-bottom:29px}
+    .chapter h2{font-size:clamp(29px,3vw,43px);font-weight:500;letter-spacing:-1.7px;line-height:1.12;margin:0;max-width:830px;text-wrap:balance}
+    .chapter h3{font-size:24px;font-weight:500;letter-spacing:-.65px;line-height:1.2;margin:39px 0 19px;padding-top:20px;border-top:1px solid var(--line);scroll-margin-top:105px}
+    .chapter h4{font-size:19px;line-height:1.4;margin:29px 0 15px;scroll-margin-top:105px}
+    .chapter p{margin:0 0 18px}
+    .chapter .source-callout{border-left:3px solid var(--red);background:var(--soft);padding:18px 20px;margin-block:24px}
+    .source-empty{display:none}
+    .chapter p,.chapter li{max-width:76ch}
+    .chapter ul,.chapter ol{margin:18px 0 26px;padding-left:24px}
+    .chapter li{padding-left:6px;margin-bottom:12px}
+    .chapter li::marker{color:var(--red);font-size:.85em;font-weight:600}
+    .chapter li ul,.chapter li ol{margin-block:13px}
+    .chapter strong{font-weight:650}
+    .chapter em{color:#444449}
+    .chapter a,.source-intro a{overflow-wrap:anywhere;text-decoration-color:var(--red)}
+    .chapter a:hover{color:var(--red)}
+    .chapter sup,.chapter sub{font-size:.7em;line-height:0}
+    .table-scroll{overflow:auto;margin:26px 0 29px;border-bottom:1px solid var(--ink);scrollbar-width:thin;scrollbar-color:var(--red) var(--soft)}
+    table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.55;text-align:left}
+    caption{text-align:left;font-size:12px;line-height:1.45;font-weight:600;color:var(--muted);padding:0 0 11px}
+    th{background:var(--ink);color:white;font-weight:500;vertical-align:top}
+    th,td{padding:15px 16px;border-bottom:1px solid var(--line);min-width:130px;overflow-wrap:break-word}
+    td{vertical-align:top}
+    td:first-child{font-weight:500}
+    tr:nth-child(even) td{background:var(--soft)}
+    td p:last-child,th p:last-child{margin-bottom:0}
+    th em{color:inherit!important}
+    table ul,table ol{padding-left:17px!important;margin-block:7px!important}
+    table p,table li{font-size:inherit}
+    table strong{font-weight:650}
+    #referencias{font-size:14px;line-height:1.7}
+    #referencias li{margin-bottom:14px}
+    .source-intro{margin-bottom:48px;border:1px solid var(--line);padding:17px 21px;font-size:13px;line-height:1.65;color:var(--muted)}
+    .source-intro summary{cursor:pointer;color:var(--ink);font-weight:500}
+    .source-intro p{margin:15px 0 0}
+    .source-intro a{color:var(--ink)}
+    .end-note{background:var(--soft);padding:28px;margin:0 0 50px;border-left:3px solid var(--red)}
+    .end-note p{font-size:13px;color:var(--muted);margin:0 0 15px}
+    .end-note .button{font-size:12px}
+    .footer{border-top:1px solid var(--ink);padding-top:23px;padding-bottom:27px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:12px}
+    .footer .footer-title{font-size:18px;font-weight:600;letter-spacing:-.5px}
+    .footer span{color:var(--muted)}
+    .footer a{display:flex;align-items:center;gap:10px;text-decoration:none}
+    .search-dialog{border:1px solid var(--ink);padding:0;width:min(680px,calc(100% - 32px));max-height:80dvh;margin:12vh auto 0;overflow:hidden;background:white;color:var(--ink)}
+    .search-dialog::backdrop{background:rgba(0,0,0,.5)}
+    .search-top{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:19px 23px;border-bottom:1px solid var(--line)}
+    .search-top h2{font-size:15px;margin:0;font-weight:500}
+    .icon-button{border:0;background:transparent;padding:7px;color:var(--ink)}
+    .search-field{margin:22px 23px 0;display:flex;gap:12px;align-items:center;border:1px solid var(--ink);padding:12px 15px}
+    .search-field input{border:0;min-width:0;flex:1;width:100%;font-size:16px;outline-offset:10px;background:white;color:var(--ink)}
+    .search-help{font-size:12px;color:var(--muted);margin:12px 23px 18px}
+    .search-results{overflow:auto;max-height:calc(80dvh - 205px);margin:0;padding:0 23px 12px;list-style:none}
+    .search-results li{border-top:1px solid var(--line)}
+    .search-hit{display:block;padding:17px 0;text-decoration:none;font-size:13px;line-height:1.65}
+    .search-hit strong{display:block;color:var(--red);font-size:11px;letter-spacing:.2px;margin-bottom:6px}
+    .search-hit:hover{background:var(--soft)}
+    mark{background:var(--ink);color:white;padding:1px 3px}
+    .search-target{animation:target-flash 2s ease-out}
+    @keyframes target-flash{from{background:#e5e5e7}to{background:transparent}}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(min-width:1500px){.hero-layout{grid-template-columns:minmax(0,1fr) 275px}.cover-number{font-size:210px}.cover-panel{min-height:408px}}
+    @media(max-width:1050px){.hero-layout{grid-template-columns:minmax(0,1fr) 190px;gap:25px}h1{font-size:8.1vw}.cover-panel{padding:20px;min-height:340px}.cover-number{font-size:145px}.reader{grid-template-columns:200px minmax(0,1fr);gap:35px}.quick-link{gap:12px}.quick-link+.quick-link{padding-left:17px}.quick-link strong{font-size:13px}.quick-number{font-size:30px}.quick-link svg{width:17px}}
+    @media(max-width:760px){html{scroll-padding-top:0}.topbar-inner{height:64px}.header-actions{gap:16px}.header-link{display:none}.search-open kbd{display:none}.search-open{padding:7px 10px}.brand strong{font-size:21px}.hero{padding-top:25px}.hero-meta{padding-bottom:15px;gap:12px}.hero-meta .edition{font-size:10px}.eyebrow{font-size:9px;letter-spacing:1px}.hero-layout{grid-template-columns:minmax(0,1fr) 110px;gap:20px;padding:30px 0}.cover-panel{padding:13px;min-height:245px}.cover-panel .eyebrow{font-size:8px;letter-spacing:.6px}.cover-number{font-size:90px;margin-left:-5px;margin-block:27px 17px}.cover-bottom{font-size:9px;padding-top:10px}.cover-bottom svg{width:20px;height:20px}h1{font-size:9.5vw;letter-spacing:-.075em;margin-bottom:19px}.hero-deck{font-size:18px}.hero-description{font-size:13px;margin-bottom:20px}.hero-actions{gap:8px}.button{gap:14px;min-height:42px;padding:9px 12px;font-size:12px}.hero-footer{font-size:10px;line-height:1.6;padding-bottom:18px}.hero-footer span:last-child{text-align:right}.quick-link{grid-template-columns:1fr auto;position:relative;padding:17px 10px 17px 0;gap:6px}.quick-link+.quick-link{padding-left:12px}.quick-number{grid-column:1/-1;font-size:25px;margin-bottom:5px}.quick-link small{font-size:8px}.quick-link strong{font-size:12px}.quick-link svg{width:14px}.document-note{font-size:11px}.reader{display:block;padding-top:30px}.sidebar{display:none}.mobile-index{display:block;position:sticky;top:64px;background:white;z-index:15;padding:12px 0;border-bottom:1px solid var(--line);margin-bottom:28px}.mobile-index label{font-size:10px;letter-spacing:.7px;text-transform:uppercase;display:block;margin-bottom:6px;color:var(--muted)}.mobile-index select{width:100%;border:1px solid var(--ink);background:white;color:var(--ink);padding:10px;font-size:14px;border-radius:0}.chapter{scroll-margin-top:190px;margin-bottom:46px}.chapter h3,.chapter h4{scroll-margin-top:190px}.chapter h2{font-size:30px;letter-spacing:-1px}.chapter-heading{padding-top:18px;margin-bottom:23px}.chapter{font-size:16px}.chapter h3{font-size:22px}.chapter h4{font-size:18px}.chapter li{margin-bottom:13px}.table-scroll{margin-block:22px}table{font-size:13px}th,td{padding:13px;min-width:150px}.source-intro{padding:14px 16px;font-size:12px}.footer{align-items:start;font-size:10px}.footer .footer-title{font-size:16px}.footer span{display:block}.footer a{white-space:nowrap}.end-note{padding:21px}}
+    @media(max-width:440px){.hero-layout{grid-template-columns:1fr;gap:0;position:relative}h1{font-size:14.2vw;letter-spacing:-.07em}.cover-panel{display:none}.hero-deck{font-size:21px}.hero-meta .edition{max-width:100px;line-height:1.35}.hero-description{max-width:310px}.hero-actions .button{flex:1}.hero-footer{gap:10px}.hero-footer span:last-child{max-width:150px}.quick-link strong{font-size:11px}.quick-link svg{display:none}.quick-link{grid-template-columns:1fr}.quick-link small{font-size:8px;letter-spacing:.1px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+    @media print{@page{margin:16mm}html{scroll-behavior:auto}body{font:10pt/1.5 Arial,sans-serif;color:#000}.topbar,.sidebar,.mobile-index,.hero-actions,.quick-nav,.cover-panel,.search-dialog,.end-note,.footer a,.skip-link{display:none!important}.wrap{width:100%;padding:0}.hero{padding-top:0}.hero-layout{display:block;padding:20px 0 12px}h1{font-size:36pt;letter-spacing:-2px}h1 span{display:inline}h1 .red{color:#000}.hero-deck{font-size:15pt}.hero-description{display:none}.hero-footer{padding-block:10px}.reader{display:block;padding-top:24px}.article{max-width:none}.chapter{margin-bottom:25px}.chapter-heading{padding-top:12px;margin-bottom:15px}.chapter h2{font-size:22pt}.chapter h3{font-size:15pt;margin-top:22px}.chapter h4{font-size:12pt}.chapter h2,.chapter h3,.chapter h4{break-after:avoid}.chapter p,.chapter li{max-width:none;orphans:3;widows:3}.table-scroll{overflow:visible;border:0}table{font-size:8pt;line-height:1.4;table-layout:fixed}th,td{min-width:0!important;padding:6px;overflow-wrap:anywhere}th{background:#eee!important;color:#000;border-top:1px solid #000}th em{color:#000!important}thead{display:table-header-group}tr{break-inside:avoid}a{color:#000;text-decoration:none}.source-intro{font-size:9pt}.source-intro summary{display:none}.source-intro>div{display:block!important}.footer{margin-top:20px}#referencias{font-size:9pt}.document-note{font-size:9pt}}
+  </style>
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#inicio" aria-label="SNC. Inicio"><span class="brand-mark" aria-hidden="true"></span><span><strong>SNC</strong><small>Cuaderno clínico</small></span></a>
+      <nav class="header-actions" aria-label="Accesos generales">
+        <a class="header-link" href="#cap-1">Leer el documento</a>
+        <a class="header-link" href="#referencias">Referencias</a>
+        <button class="search-open" id="open-search" type="button" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>Buscar<kbd id="search-shortcut">Ctrl K</kbd></button>
+      </nav>
+    </div>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-meta"><span class="eyebrow">Infecciones del sistema nervioso central</span><span class="edition">Edición web · 0.5.1</span></div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <h1 id="page-title"><span>Meningitis</span><span class="red">bacteriana.</span></h1>
+          <p class="hero-deck">Aguda. Del adulto.</p>
+          <p class="hero-description">Clínica, diagnóstico, tratamiento y seguimiento de la meningitis adquirida en la comunidad.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#cap-1">Leer el documento<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+            <a class="button" href="entregables/Meningitis_bacteriana_aguda_0.5.1.docx" download>Descargar Word<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
+          </div>
+        </div>
+        <div class="cover-panel" aria-hidden="true"><span class="eyebrow">Infecciones del SNC<br>Capítulo</span><span class="cover-number">01</span><div class="cover-bottom"><span>Meningitis bacteriana<br>Adquirida en la comunidad</span><svg viewBox="0 0 24 24"><path d="M4 20 20 4M4 4h16v16"/></svg></div></div>
+      </div>
+      <div class="hero-footer"><span>Autor <strong>Juan Arenas</strong></span><span>11 secciones clínicas · 8 tablas · Bibliografía comentada</span></div>
+      <nav class="quick-nav" aria-label="Acceso rápido a apartados clínicos">
+        <a class="quick-link" href="#cap-4"><span class="quick-number">04</span><span><small>Valoración inicial</small><strong>Secuencia en urgencias</strong></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <a class="quick-link" href="#cap-6"><span class="quick-number">06</span><span><small>Tratamiento</small><strong>Antibióticos y pautas</strong></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <a class="quick-link" href="#cap-10"><span class="quick-number">10</span><span><small>Prevención</small><strong>Profilaxis de contactos</strong></span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </nav>
+      <div class="document-note"><p>Material de consulta y formación. Antes de prescribir, comprobar dosis, ajustes y protocolos del centro. El número de versión identifica el documento; no acredita una validación clínica.</p></div>
+    </section>
+    <div class="reader" id="contenido" tabindex="-1">
+      <aside class="sidebar" aria-label="Índice del documento">
+        <div class="sidebar-heading"><span class="eyebrow">En este documento</span><span>01—11</span></div>
+        <nav class="toc" id="toc"><a href="#cap-1"><span class="toc-number">01</span><span>Definición y fisiopatología</span></a>
+<a href="#cap-2"><span class="toc-number">02</span><span>Epidemiología</span></a>
+<a href="#cap-3"><span class="toc-number">03</span><span>Etiología</span></a>
+<a href="#cap-4"><span class="toc-number">04</span><span>Valoración inicial: tiempos y secuencia en urgencias</span></a>
+<a href="#cap-5"><span class="toc-number">05</span><span>Pruebas complementarias</span></a>
+<a href="#cap-6"><span class="toc-number">06</span><span>Tratamiento antibiótico empírico</span></a>
+<a href="#cap-7"><span class="toc-number">07</span><span>Tratamiento dirigido y duración</span></a>
+<a href="#cap-8"><span class="toc-number">08</span><span>Tratamiento adyuvante</span></a>
+<a href="#cap-9"><span class="toc-number">09</span><span>Criterios de ingreso</span></a>
+<a href="#cap-10"><span class="toc-number">10</span><span>Profilaxis de contactos y salud pública</span></a>
+<a href="#cap-11"><span class="toc-number">11</span><span>Estudio de predisposición, vacunación y seguimiento</span></a>
+<a href="#referencias"><span class="toc-number">R</span><span>Referencias</span></a></nav>
+        <div class="sidebar-footer">Documento original · 0.5.1<br><a href="entregables/Meningitis_bacteriana_aguda_0.5.1.docx" download>Descargar en Word<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a><br><button class="icon-button" id="print-button" type="button" hidden>Imprimir / guardar PDF</button></div>
+      </aside>
+      <div class="article">
+        <div class="mobile-index" id="mobile-index" hidden><label for="chapter-select">Ir a un apartado</label><select id="chapter-select"><option value="">Seleccionar apartado</option></select></div>
+        <details class="source-intro" id="source-intro"><summary>Fuentes y alcance de esta revisión</summary><div><p data-source-index="2" class="source-callout"><strong>Fuentes de esta revisión</strong>: SEN 2025 → Mensa 2026 → ESCMID 2016 → NICE NG240 → SEMES 2012. La SEN 2025 es la fuente de referencia y solo se cita cuando otra fuente dice algo distinto. Los datos de resistencia local proceden de informes internos de la FJD (2024). La SEMES 2012 solo se cita donde es la única fuente. Precisiones externas: EUCAST 2026 para puntos de corte, CIMA para cloxacilina, CDC para aislamiento y quimioprofilaxis, calendario de Madrid 2026 y los estudios citados para PCR, corticoides y trombosis venosa.</p>
+<p data-source-index="3" class="source-callout"><strong>Capítulos complementarios </strong><strong>(pendientes de revisión)</strong>: 2. Meningitis linfocitaria subaguda · 3. Encefalitis · 4. Absceso cerebral · 5. Infecciones parameníngeas y medulares · 6. Derivaciones de LCR y meningitis posneuroquirúrgica · 7. Infecciones fúngicas y parasitarias · 8. Complicaciones de la punción lumbar.</p></div></details>
+        <div id="clinical-content"><section class="chapter" id="cap-1" data-title="1. Definición y fisiopatología">
+<header class="chapter-heading"><h2 data-source-index="5"><span class="source-bookmark" id="doc-bookmark-0"></span><strong>1. </strong><strong>Definición y fisiopatología</strong></h2></header>
+<p data-source-index="6">La <strong>meningitis</strong> es una inflamación de las leptomeninges que suele acompañarse de <strong>aumento de leucocitos en el LCR</strong>. La presentación clásica combina <strong>cefalea, fiebre, rigidez de nuca y alteración del estado mental</strong>. Por su curso, la SEMES 2012 distingue la forma aguda (48‑72 h) y la subaguda (&gt;3‑7 días); la crónica dura ≥4 semanas.</p>
+<p data-source-index="7">La <strong>meningitis bacteriana aguda (MBA)</strong> suele producirse por <strong>vía hematógena</strong>, en cuatro pasos: colonización de mucosas (respiratoria; digestiva en <em>Listeria</em> y enterobacterias), invasión del torrente sanguíneo (favorecida por una infección vírica previa, el tabaco, el alcohol, la asplenia, el déficit de complemento y la agammaglobulinemia), supervivencia intravascular gracias a la cápsula polisacárida e invasión meníngea a través de las vénulas poscapilares. También puede llegar <strong>por contigüidad</strong> (otitis, sinusitis, mastoiditis) o <strong>por una vía directa</strong>: fístula de LCR tras una fractura de la base del cráneo, implante coclear o neurocirugía. En el espacio subaracnoideo las bacterias proliferan y desencadenan una respuesta inflamatoria intensa, con reclutamiento de neutrófilos, que causa <strong>edema cerebral, hipertensión intracraneal (HTIC), vasculitis e infartos, trombosis de senos venosos, hidrocefalia y daño coclear</strong>. En modelos experimentales, el pronóstico depende de la intensidad de esa inflamación, que la <strong>lisis bacteriana provocada por el propio antibiótico</strong> amplifica. Por eso en los grandes ensayos la dexametasona se dio antes o con la primera dosis de antibiótico (ESCMID 2016).</p>
+<h3 data-source-index="8" id="sub-8"><span class="source-bookmark" id="doc-bookmark-1"></span><strong>1.1. </strong><strong>Clínica</strong></h3>
+<p data-source-index="9">Casi todos los pacientes tienen al menos dos de estos datos: <strong>FIEBRE, CEFALEA, RIGIDEZ DE NUCA Y ALTERACIÓN DEL ESTADO MENTAL</strong>. Pero menos de la mitad los tienen todos: <strong>con dos de ellos ya hay que plantearse una MBA</strong>.</p>
+<ul>
+<li data-source-index="10"><strong>La ausencia de los signos clásicos NO descarta la MBA</strong> (ESCMID, grado A). La tríada clásica (fiebre, rigidez de nuca y alteración de la consciencia) solo está en <strong>≈40 %</strong> de los adultos (SEN 2025; 41‑51 % según la ESCMID); el 95 % tiene al menos dos de los cuatro datos (estudio holandés citado por la SEN 2025). Para predecir pleocitosis, la sensibilidad es baja: <strong>rigidez de nuca 31 %, Kernig 11 %, Brudzinski 9 %</strong> (ESCMID).</li>
+<li data-source-index="11">Frecuencia de cada dato: cefalea intensa 84 %, fiebre &gt;38 °C 74 %, rigidez de nuca 74 %, GCS &lt;14: 71 %, náuseas 62 %; con menos frecuencia, crisis 23 %, afasia o déficit motor focal 22 %, coma 13 %, pares craneales 9 %, exantema 8 % y papiledema 4 %. Suele instaurarse en <strong>24‑72 h</strong>, aunque la meningocócica puede ser fulminante en pocas horas (síndrome de Waterhouse-Friderichsen).</li>
+<li data-source-index="12"><strong>Pistas de etiología</strong>: ver la tabla de la sección 3.</li>
+<li data-source-index="13"><strong>Petequias o púrpura</strong>: aparecen en el <strong>20‑52 %</strong> de los adultos con MBA y, cuando están, <strong>son meningocócicas en &gt;90 %</strong> (ESCMID). <strong>No descartar la enfermedad meningocócica por la ausencia de exantema</strong> (NICE 1.1.10).</li>
+<li data-source-index="14">Buscar en la exploración (SEMES 2012): <strong>estabilidad hemodinámica y constantes</strong> (PA, temperatura, FC y FR), <strong>focos asociados</strong> (otitis, sinusitis, neumonía, endocarditis), <strong>lesiones cutáneas</strong>, <strong>nivel de consciencia (GCS)</strong>, <strong>focalidad</strong> y <strong>datos de HTIC</strong> (papiledema, HTA, bradicardia). Hacer otoscopia y fondo de ojo.</li>
+<li data-source-index="15">Presentaciones atípicas que dificultan el diagnóstico (NICE, tabla 2; SEMES 2012): en el <strong>anciano</strong>, menos fiebre y rigidez, y la meningitis se confunde con un delirium; en el <strong>joven</strong>, la alteración de conducta se atribuye a alcohol o drogas; en el <strong>neutropénico</strong>, la reacción inflamatoria es escasa. La rigidez de nuca es difícil de valorar si hay demencia o artrosis cervical. <strong>La fiebre puede faltar</strong> en ancianos, inmunodeprimidos, pacientes en shock o que toman antitérmicos, y la rigidez de nuca en niños, ancianos e inmunodeprimidos.</li>
+</ul>
+<h3 data-source-index="16" id="sub-16"><span class="source-bookmark" id="doc-bookmark-2"></span><strong>1.2. </strong><strong>Diagnóstico</strong></h3>
+<p data-source-index="17">Se confirma con la <strong>clínica, la analítica de sangre y el LCR</strong>.</p>
+<p data-source-index="18">El estudio del LCR incluye <strong>Gram, cultivo y PCR</strong>. La PCR conserva utilidad tras iniciar antibióticos, especialmente cuando el Gram o el cultivo son negativos. Sin embargo, su positividad puede disminuir con el tiempo; la interpretación debe considerar la técnica empleada y el momento de obtención de la muestra (Brink 2015, PCR de amplio espectro en adultos).</p>
+<p data-source-index="19">Diagnóstico diferencial: la mayoría de los pacientes con sospecha de MBA acaba con otro diagnóstico, sobre todo <strong>meningitis vírica</strong> (ESCMID), con LCR habitualmente linfocitario (en las primeras 24 h puede haber predominio de neutrófilos) y glucorraquia normal o ligeramente disminuida. Muchos signos de la MBA aparecen también en <strong>otras sepsis, hemorragia o isquemia intracraneal y neumonía</strong> (NICE 1.1.17). Hay que considerar también la meningitis tuberculosa y la fúngica (de curso subagudo), las infecciones parameníngeas, las rickettsiosis, la meningitis carcinomatosa y la <strong>meningitis aséptica por fármacos</strong> (AINE, antibióticos, quimioterapia intratecal e <strong>inhibidores de puntos de control inmunitario</strong>). La <strong>meningitis asociada a cuidados sanitarios</strong> (neurocirugía, derivaciones de LCR, traumatismo penetrante) tiene otra etiología (estafilococos, bacilos gramnegativos) y otra pauta empírica (ver capítulo 6).</p>
+</section>
+<section class="chapter" id="cap-2" data-title="2. Epidemiología">
+<header class="chapter-heading"><h2 data-source-index="20"><span class="source-bookmark" id="doc-bookmark-3"></span><strong>2. </strong><strong>Epidemiología</strong></h2></header>
+<ul>
+<li data-source-index="21"><strong>Incidencia</strong> de MBA en adultos: <strong>4‑8 casos/100.000 habitantes/año</strong> (SEMES 2012). <strong>Las meningitis víricas son, en general, más frecuentes que las bacterianas</strong>, especialmente en población infantil.</li>
+<li data-source-index="22">Tras las vacunas conjugadas, <em><strong>H. influenzae</strong></em><strong> tipo b prácticamente ha desaparecido</strong> y la MBA <strong>afecta hoy más a adultos que a niños</strong>. El meningococo del adulto es sobre todo del <strong>serogrupo B</strong> (ESCMID).</li>
+<li data-source-index="23">La <strong>enfermedad meningocócica</strong> bajó <strong>más de un 50 % en España en 2020‑2022</strong>, coincidiendo con las medidas de protección frente a la COVID-19.</li>
+<li data-source-index="24"><strong>Mortalidad</strong> de la MBA del adulto: <strong>en torno al 30 %</strong>.</li>
+<li data-source-index="25"><strong>Factores de mal pronóstico</strong>: <strong>edad avanzada</strong>, otitis o sinusitis, <strong>GCS bajo al ingreso</strong>, <strong>taquicardia</strong> o compromiso hemodinámico, hemocultivos positivos, VSG alta, <strong>trombopenia</strong>, <strong>LCR con &lt;100 células/µL</strong> y <strong>crisis en las primeras 24 h</strong> o estado epiléptico.</li>
+<li data-source-index="26"><strong>Secuelas</strong> (ESCMID): <strong>un tercio de los supervivientes</strong> tiene quejas persistentes. Hay <strong>hipoacusia neurosensorial en el 5‑35 %</strong> (bilateral grave en el 4 %) y, en adultos, <strong>déficit cognitivo en el 32 %</strong> frente al 6 % de los controles, sobre todo enlentecimiento. <em>La SEN 2025 cifra las secuelas auditivas o vestibulares en el 10‑30 %.</em><em> Mensa 2026: aproximadamente el </em><em><strong>30 % de los adultos supervivientes</strong></em><em> presenta déficit focal, hipoacusia, epilepsia o deterioro cognitivo que persiste </em><em><strong>&gt;3 meses tras el alta</strong></em><em>.</em></li>
+<li data-source-index="27"><strong>Evolución hospitalaria</strong> (ESCMID): <strong>la mitad de los adultos desarrolla focalidad</strong> durante el ingreso y <strong>un tercio, insuficiencia hemodinámica o respiratoria</strong>.</li>
+<li data-source-index="28"><strong>Recurrencia</strong>: <strong>1‑5 %</strong> tras una meningitis neumocócica (ESCMID).</li>
+<li data-source-index="29">Tiempo hasta el antibiótico: <strong>retrasarlo se asocia con fuerza a muerte y mal pronóstico, y el retraso suele deberse a la TC antes de la PL</strong> (ESCMID). En la revisión de la NICE, el antibiótico inmediato ante la sospecha redujo la mortalidad en adultos y, frente a retrasos &gt;6 h, también el deterioro funcional.</li>
+</ul>
+</section>
+<section class="chapter" id="cap-3" data-title="3. Etiología">
+<header class="chapter-heading"><h2 data-source-index="30"><span class="source-bookmark" id="doc-bookmark-4"></span><strong>3. </strong><strong>Etiología</strong></h2></header>
+<p data-source-index="31"><em><strong>Streptococcus pneumoniae</strong></em> es la primera causa en el adulto, seguido de <em><strong>Neisseria meningitidis</strong></em>. <em><strong>Listeria monocytogenes</strong></em> es la <strong>tercera</strong> (sobre todo en ancianos e inmunodeprimidos). <em><strong>H. influenzae</strong></em> y <em><strong>S. aureus</strong></em> causan cada uno el 1‑2 %; <em>H. influenzae</em> se asocia a otitis o sinusitis y <em>S. aureus</em> a endocarditis (ESCMID).</p>
+<p data-source-index="32">Series europeas de adultos recogidas por la ESCMID (4.060 casos): <strong>neumococo 53 %, meningococo 27 %, </strong><em><strong>Listeria</strong></em><strong> 4 %, </strong><em><strong>H. influenzae</strong></em><strong> 3 %</strong> y otros 13 %. Neumococo y meningococo suman el 80 % de las MBA del adulto; <em>Listeria</em> va en aumento por el envejecimiento y la inmunosupresión; el <strong>estreptococo del grupo B</strong> (<em>S. agalactiae</em>) es frecuente en <strong>&gt;50 años con enfermedades debilitantes</strong>; y <em>H. influenzae</em> queda para ancianos con enfermedad respiratoria y niños no vacunados.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 1 · Etiología">
+<table>
+<caption>Tabla 1 · Etiología</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="33-0-0"><p data-source-index="33"><strong>Patógeno</strong></p></th>
+<th scope="col" data-source-cell="33-0-1"><p data-source-index="33"><strong>Factores de riesgo</strong></p></th>
+<th scope="col" data-source-cell="33-0-2"><p data-source-index="33"><strong>Pistas clínicas</strong></p></th>
+<th scope="col" data-source-cell="33-0-3"><p data-source-index="33"><strong>Gram</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="33-1-0"><p data-source-index="33"><strong>NEUMOCOCO</strong></p></td>
+<td data-source-cell="33-1-1"><p data-source-index="33"><strong>Fractura de base de cráneo</strong>, <strong>implante coclear</strong> y cirugía ORL; <strong>fístula de LCR</strong>, asplenia, enolismo, diabetes, cáncer, VIH, hipogammaglobulinemia, nefropatía o hepatopatía crónica (ESCMID)</p></td>
+<td data-source-cell="33-1-2"><p data-source-index="33">Otitis, sinusitis o neumonía asociadas; laberintitis purulenta con hipoacusia; ictus isquémico (16 % de las MBA, sobre todo neumocócicas); crisis algo más frecuentes</p></td>
+<td data-source-cell="33-1-3"><p data-source-index="33">Diplococos grampositivos</p></td>
+</tr>
+<tr>
+<td data-source-cell="33-2-0"><p data-source-index="33"><strong>MENINGOCOCO</strong></p></td>
+<td data-source-cell="33-2-1"><p data-source-index="33">A menudo ninguno; contacto con un caso o brote; <strong>déficit de complemento o tratamiento con inhibidores del complemento</strong>; asplenia; estudiantes en residencias; no vacunado (NICE 1.1.14; ESCMID)</p></td>
+<td data-source-cell="33-2-2"><p data-source-index="33"><strong>Petequias / púrpura</strong>; artritis (7 % de las MBA, dos tercios meningocócicas; también <em>Borrelia</em> y <em>Brucella</em>; el cultivo del líquido articular puede identificar el microorganismo)</p></td>
+<td data-source-cell="33-2-3"><p data-source-index="33">Diplococos gramnegativos</p></td>
+</tr>
+<tr>
+<td data-source-cell="33-3-0"><p data-source-index="33"><em><strong>LISTERIA</strong></em></p></td>
+<td data-source-cell="33-3-1"><p data-source-index="33"><strong>&gt;50 años</strong>; embarazo; inmunosupresión celular (corticoides, trasplante, cáncer sólido o hematológico, VIH); diabetes; enolismo; cirrosis; nefropatía o hepatopatía (NICE)</p></td>
+<td data-source-cell="33-3-2"><p data-source-index="33"><strong>Romboencefalitis</strong> (ataxia, pares craneales bajos, nistagmo); focalidad precoz</p></td>
+<td data-source-cell="33-3-3"><p data-source-index="33">Bacilos/cocobacilos grampositivos</p></td>
+</tr>
+<tr>
+<td data-source-cell="33-4-0"><p data-source-index="33"><em><strong>H. INFLUENZAE</strong></em></p></td>
+<td data-source-cell="33-4-1"><p data-source-index="33">Infección ORL; déficit de inmunidad humoral; diabetes; enolismo; asplenia; mieloma (ESCMID)</p></td>
+<td data-source-cell="33-4-2"><p data-source-index="33">Otitis, sinusitis, faringitis</p></td>
+<td data-source-cell="33-4-3"><p data-source-index="33">Cocobacilos gramnegativos</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="34" class="source-empty"></p>
+<p data-source-index="35"><strong>Situaciones especiales</strong> (además de lo esperable por la edad):</p>
+<ul>
+<li data-source-index="36"><strong>Neurocirugía, traumatismo penetrante, drenaje lumbar o ventricular, celulitis o endocarditis</strong>: <em>S. aureus</em>, <em>S. epidermidis</em>, bacilos gramnegativos (<em>P. aeruginosa</em>) y <em>Cutibacterium acnes</em>.</li>
+<li data-source-index="37"><strong>Cirugía ORL, fractura de la base del cráneo o implante coclear</strong>: neumococo, <em>H. influenzae</em> y estreptococos del grupo A.</li>
+<li data-source-index="38"><strong>Inmunidad celular alterada</strong> (corticoides, trasplante renal), <strong>alcoholismo, cirrosis y neoplasias sólidas o hematológicas</strong>: <em>Listeria</em>.</li>
+<li data-source-index="39"><strong>Déficit de inmunidad humoral</strong>: <em>H. influenzae</em>.</li>
+<li data-source-index="40"><strong>Asplenia</strong>: neumococo, meningococo y <em>H. influenzae</em>.</li>
+<li data-source-index="41"><strong>Enfermedad médica avanzada o estrongiloidiasis diseminada</strong>: bacilos gramnegativos (<em>P. aeruginosa</em>, <em>Klebsiella</em>). Las enterobacterias también afectan a inmunodeprimidos y a pacientes con diabetes, cirrosis, alcoholismo o infección urinaria.</li>
+</ul>
+<p data-source-index="42">Tras las vacunas antineumocócicas conjugadas se ha observado en adultos un <strong>reemplazo de serotipos</strong>, por lo que la vigilancia sigue siendo necesaria (ESCMID, con datos de Barcelona).</p>
+</section>
+<section class="chapter" id="cap-4" data-title="4. Valoración inicial: tiempos y secuencia en urgencias">
+<header class="chapter-heading"><h2 data-source-index="43"><span class="source-bookmark" id="doc-bookmark-5"></span><strong>4. </strong><strong>Valoración inicial: tiempos y secuencia en urgencias</strong></h2></header>
+<p data-source-index="44" class="source-callout"><strong>LA MBA ES UNA EMERGENCIA TIEMPO-DEPENDIENTE: </strong><strong>ANTIBIÓTICO IV EN MENOS DE 1 HORA DESDE LA LLEGADA</strong> (ESCMID, grado A; NICE 1.4.1). <em>Mensa 2026 recomienda iniciar el antibiótico </em><em><strong>en los primeros 30 min desde el diagnóstico</strong></em><em>.</em></p>
+<ol start="1">
+<li data-source-index="45"><strong>Estabilizar</strong> y buscar datos de sepsis.</li>
+<li data-source-index="46"><strong>Extraer hemocultivos y analítica ANTES del antibiótico</strong> (ESCMID, grado A; NICE 1.6.1), y antes de la PL.</li>
+<li data-source-index="47"><strong>Hacer la PL antes del antibiótico </strong><strong>SOLO si es segura y no lo retrasa de forma relevante</strong> (NICE 1.4.9). Si no, se inicia el tratamiento y se hace la PL en cuanto sea posible (NICE 1.4.10). La NICE admite, según el juicio clínico, retrasar el antibiótico «ligeramente más de 1 hora» si así se puede hacer antes la PL.</li>
+<li data-source-index="48"><strong>Si la PL se va a retrasar (por ejemplo, por la TC), iniciar el tratamiento empírico de inmediato ante la sospecha clínica, tras los hemocultivos, aunque el diagnóstico no esté confirmado</strong> (ESCMID, grado A).</li>
+<li data-source-index="49"><strong>Dexametasona con o justo antes de la primera dosis de antibiótico</strong>, sin retrasar el antibiótico por ella (ESCMID; NICE 1.8.5).</li>
+</ol>
+<h3 data-source-index="50" id="sub-50"><span class="source-bookmark" id="doc-bookmark-6"></span><strong>4.1. </strong><strong>¿TC craneal ANTES de la punción lumbar?</strong></h3>
+<p data-source-index="51"><strong>La SEN 2025</strong> <strong>recomienda neuroimagen antes de la PL</strong>, generalmente TC craneal, pero <strong>solo la considera obligatoria ante la posibilidad de una lesión intracerebral con riesgo de herniación tras la PL</strong>. Criterios:</p>
+<ul>
+<li data-source-index="52"><strong>Focalidad neurológica</strong>.</li>
+<li data-source-index="53"><strong>Bajo nivel de consciencia</strong>.</li>
+<li data-source-index="54"><strong>Crisis epilépticas asociadas</strong>.</li>
+<li data-source-index="55"><strong>Papiledema u otros datos de hipertensión intracraneal</strong>.</li>
+<li data-source-index="56"><strong>Inmunosupresión</strong> que pueda facilitar la presencia de abscesos cerebrales.</li>
+<li data-source-index="57"><strong>Proceso oncológico activo conocido</strong>.</li>
+<li data-source-index="58"><strong>Sospecha de absceso epidural espinal</strong>.</li>
+<li data-source-index="59"><strong>Plaquetopenia o diátesis hemorrágica</strong>, incluido el tratamiento anticoagulante.</li>
+</ul>
+<p data-source-index="60" class="source-callout"><strong>LA NEUROIMAGEN NUNCA DEBE RETRASAR EL INICIO DEL ANTIBIÓTICO</strong>. Si se necesita imagen, <strong>extraer sangre, administrar antibióticos y estabilizar al paciente antes de realizarla</strong> (NICE 1.4.8).</p>
+<p data-source-index="61"><strong>Matices de NICE NG240 (2024):</strong></p>
+<ul>
+<li data-source-index="62">La neuroimagen antes de la PL <strong>no debe hacerse de rutina</strong>. La indica si hay <strong>factores de riesgo de lesión ocupante de espacio en evolución</strong>, <strong>focalidad neurológica nueva (incluidas crisis o posturas anómalas)</strong>, <strong>reacciones pupilares anormales</strong>, o <strong>GCS ≤9 o descenso progresivo y sostenido, o rápido, del nivel de consciencia</strong>.</li>
+<li data-source-index="63">Con estos factores, <strong>no realizar la PL hasta que se hayan resuelto</strong>. El <strong>riesgo hemorrágico debe tratarse y estabilizarse antes de la PL</strong>.</li>
+</ul>
+<p data-source-index="64" class="source-callout"><em>La ESCMID 2016 (grado A) limita la TC previa a la PL a cuatro situaciones: focalidad neurológica (salvo parálisis de pares craneales), crisis de nueva aparición, GCS &lt;10 e inmunodepresión grave; sin ellas, no la recomienda.</em></p>
+<h3 data-source-index="65" id="sub-65"><span class="source-bookmark" id="doc-bookmark-7"></span><strong>4.2. </strong><strong>Contraindicaciones de la punción lumbar</strong></h3>
+<ul>
+<li data-source-index="66"><strong>Signos de HTIC o riesgo de herniación</strong> (los criterios de imagen de arriba; hidrocefalia obstructiva, edema cerebral, lesión ocupante de espacio): primero la imagen y no puncionar hasta resolverlos (NICE 1.4.7, 1.4.12).</li>
+<li data-source-index="67"><strong>Púrpura extensa o en rápida progresión</strong> (NICE 1.4.12).</li>
+<li data-source-index="68"><strong>Coagulopatía o trombopenia</strong> (por ejemplo, anticoagulación reciente) (ESCMID). </li>
+<li data-source-index="69"><strong>Sospecha de absceso epidural espinal</strong>.</li>
+<li data-source-index="70"><strong>Infección en el punto de punción</strong> (NICE; ESCMID).</li>
+<li data-source-index="71"><strong>Inestabilidad</strong>: tratar y estabilizar antes una vía aérea no protegida, compromiso respiratorio, shock o crisis no controladas (NICE 1.4.11; ESCMID).</li>
+</ul>
+<p data-source-index="72"><strong>No puncionar mientras persistan estos factores, aunque la neuroimagen sea normal</strong> (NICE 1.4.7 y 1.4.11‑1.4.12). Complicaciones de la PL (cefalea pospunción, hematoma, infección, herniación): capítulo 8.</p>
+</section>
+<section class="chapter" id="cap-5" data-title="5. Pruebas complementarias">
+<header class="chapter-heading"><h2 data-source-index="73"><span class="source-bookmark" id="doc-bookmark-8"></span><strong>5. </strong><strong>Pruebas complementarias</strong></h2></header>
+<h3 data-source-index="74" id="sub-74"><span class="source-bookmark" id="doc-bookmark-9"></span><strong>5.1. </strong><strong>Sangre</strong></h3>
+<ul>
+<li data-source-index="75"><strong>2 HEMOCULTIVOS antes del antibiótico</strong> (ESCMID, grado A). Positivos en el 50‑90 % de las MBA; según la ESCMID, ≈75 % en la neumocócica, 50‑90 % en la de <em>H. influenzae</em> y <strong>40‑60 % en la meningocócica</strong>; el antibiótico previo reduce su rendimiento en ≈20 %.</li>
+<li data-source-index="76">Casi la mitad de los pacientes tiene una <strong>condición predisponente</strong> que justifica ampliar el estudio: foco parameníngeo (sinusitis, otomastoiditis, absceso epidural, empiema subdural), traumatismo craneal o neurocirugía recientes, infección a distancia (neumonía, endocarditis), inmunosupresión (alcoholismo, esplenectomía, diabetes, VIH) o neoplasia.</li>
+<li data-source-index="77"><strong>Hemograma</strong>: valorar leucocitosis, desviación izquierda, neutropenia y plaquetas. La <strong>trombopenia es un factor de mal pronóstico</strong>.</li>
+<li data-source-index="78"><strong>Coagulación</strong>: descartar coagulopatía.</li>
+<li data-source-index="79"><strong>Bioquímica</strong>: electrolitos (hiponatremia por SIADH), creatinina y <strong>glucemia inmediatamente antes de la PL</strong> para calcular el cociente glucosa LCR/sangre (NICE 1.4.13).</li>
+<li data-source-index="80"><strong>Proteína C reactiva o procalcitonina</strong> (NICE 1.4.4). <em><strong>Valores normales de proteína C reactiva, PCT o leucocitos NO descartan la MBA</strong></em> (NICE 1.4.5). Para la ESCMID se asocian a infección bacteriana pero no permiten el diagnóstico, y pierden valor si hay otro foco (neumonía, sepsis). La NICE prefiere la proteína C reactiva (la PCT no fue claramente superior y es más cara).</li>
+<li data-source-index="81"><strong>PCR (reacción en cadena de la polimerasa) en sangre total para meningococo y neumococo</strong> (NICE 1.4.4). <strong>Lactato</strong> si se sospecha enfermedad meningocócica (NICE 1.5.3).</li>
+<li data-source-index="82"><strong>SEROLOGÍA DE VIH EN TODOS LOS ADULTOS</strong> con MBA o enfermedad meningocócica (NICE 1.10.1).</li>
+<li data-source-index="83"><strong>Frotis faríngeo para cultivo de meningococo</strong>, preferiblemente antes del antibiótico (NICE 1.4.3), para tipar la cepa y orientar el manejo de contactos y brotes.</li>
+<li data-source-index="84"><strong>Radiografía de tórax</strong> y cultivos de focos sospechosos (SEMES 2012).</li>
+</ul>
+<h3 data-source-index="85" id="sub-85"><span class="source-bookmark" id="doc-bookmark-10"></span><strong>5.2. </strong><strong>LCR</strong></h3>
+<p data-source-index="86"><strong>Medir la presión de apertura</strong> y pedir <strong>recuento celular con fórmula, proteínas, glucosa, lactato, Gram, cultivo y PCR múltiple</strong> (ESCMID, grado A; NICE 1.4.14). <strong>Guardar el LCR sobrante</strong> por si hacen falta más pruebas (NICE 1.4.15). La NICE pide la citobioquímica disponible en <strong>&lt;4 h</strong> (1.4.16). Ampliar el estudio etiológico según el contexto clínico (ver capítulo 2).</p>
+<p data-source-index="87">LCR normal (SEMES 2012): claro, presión de apertura de 5‑20 cm H₂O, &lt;5 células/µL (mononucleares), glucosa al 60‑80 % de la glucemia y proteínas de 15‑45 mg/dL. Con 5‑10 células/µL ya puede ser patológico.</p>
+<p data-source-index="88"><strong>Perfil del LCR en la MBA y en la meningoencefalitis vírica</strong></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 2 · LCR">
+<table>
+<caption>Tabla 2 · LCR</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="89-0-0"><p data-source-index="89"><strong>Parámetro</strong></p></th>
+<th scope="col" data-source-cell="89-0-1"><p data-source-index="89"><strong>MBA: perfil habitual</strong></p></th>
+<th scope="col" data-source-cell="89-0-2"><p data-source-index="89"><strong>MBA: datos que la hacen especialmente probable</strong></p></th>
+<th scope="col" data-source-cell="89-0-3"><p data-source-index="89"><strong>Meningoencefalitis vírica</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="89-1-0"><p data-source-index="89"><strong>Presión de apertura</strong></p></td>
+<td data-source-cell="89-1-1"><p data-source-index="89"><strong>&gt;20 cm H₂O</strong></p></td>
+<td data-source-cell="89-1-2"><p data-source-index="89">—</p></td>
+<td data-source-cell="89-1-3"><p data-source-index="89">Normal o elevada</p></td>
+</tr>
+<tr>
+<td data-source-cell="89-2-0"><p data-source-index="89"><strong>Leucocitos en el LCR</strong></p></td>
+<td data-source-cell="89-2-1"><p data-source-index="89">100‑1.000 células/µL, de predominio polinuclear</p></td>
+<td data-source-cell="89-2-2"><p data-source-index="89"><strong>&gt;2.000 células/µL o &gt;1.180 polinucleares/µL</strong></p></td>
+<td data-source-cell="89-2-3"><p data-source-index="89">Habitualmente <strong>10‑500/µL</strong>, de predominio linfocitario*</p></td>
+</tr>
+<tr>
+<td data-source-cell="89-3-0"><p data-source-index="89"><strong>Glucosa</strong></p></td>
+<td data-source-cell="89-3-1"><p data-source-index="89"><strong>&lt;45 mg/dL o &lt;40 % de la glucemia plasmática simultánea</strong></p></td>
+<td data-source-cell="89-3-2"><p data-source-index="89"><strong>&lt;45 mg/dL</strong>†</p></td>
+<td data-source-cell="89-3-3"><p data-source-index="89">Normal o ligeramente disminuida</p></td>
+</tr>
+<tr>
+<td data-source-cell="89-4-0"><p data-source-index="89"><strong>Proteínas</strong></p></td>
+<td data-source-cell="89-4-1"><p data-source-index="89"><strong>&gt;50 mg/dL</strong></p></td>
+<td data-source-cell="89-4-2"><p data-source-index="89"><strong>&gt;220 mg/dL</strong></p></td>
+<td data-source-cell="89-4-3"><p data-source-index="89"><strong>40‑120 mg/dL</strong></p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="90"><em>Perfiles orientativos, con solapamiento. El perfil de MBA aparece en más del 90 % de los pacientes; con </em><em><strong>Listeria</strong></em><em> el LCR puede ser linfocitario. *En fases precoces de la infección vírica puede haber LCR normal o predominio neutrofílico (ver capítulo 2).</em><em> †La ESCMID 2016 (&lt;1,9 mmol/L) y Mensa 2026 (&lt;34,23 mg/dL) dan ≈34 mg/dL para este predictor, y la ESCMID considera cada umbral un predictor por sí solo; el &lt;45 mg/dL de la SEN repite su umbral del perfil habitual (posible errata).</em></p>
+<p data-source-index="91"><strong>Rendimiento de las pruebas del LCR</strong> (ESCMID 2016, salvo donde se indica):</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 3 · LCR">
+<table>
+<caption>Tabla 3 · LCR</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="92-0-0"><p data-source-index="92"><strong>Prueba</strong></p></th>
+<th scope="col" data-source-cell="92-0-1"><p data-source-index="92"><strong>Rendimiento</strong></p></th>
+<th scope="col" data-source-cell="92-0-2"><p data-source-index="92"><strong>Comentario</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="92-1-0"><p data-source-index="92"><strong>Cultivo</strong></p></td>
+<td data-source-cell="92-1-1"><p data-source-index="92">Positivo en el 60‑90 %</p></td>
+<td data-source-cell="92-1-2"><p data-source-index="92">El antibiótico previo lo reduce un 10‑20 %<em> (la SEN 2025 dice que desciende «a un 10‑20 %»)</em></p></td>
+</tr>
+<tr>
+<td data-source-cell="92-2-0"><p data-source-index="92"><strong>Gram</strong></p></td>
+<td data-source-cell="92-2-1"><p data-source-index="92">Especificidad ≈100 %. Sensibilidad: neumococo 90 %, meningococo 70‑90 %, <em>H. influenzae</em> 50 %, <em><strong>Listeria</strong></em><strong> 25‑35 %</strong></p></td>
+<td data-source-cell="92-2-2"><p data-source-index="92">Apenas pierde rendimiento con antibiótico previo</p></td>
+</tr>
+<tr>
+<td data-source-cell="92-3-0"><p data-source-index="92"><strong>PCR</strong></p></td>
+<td data-source-cell="92-3-1"><p data-source-index="92">Sensibilidad: neumococo 79‑100 %, meningococo 91‑100 %, <em>H. influenzae</em> 67‑100 %; especificidad 95‑100 %</p></td>
+<td data-source-cell="92-3-2"><p data-source-index="92">Útil tras antibióticos, pero su positividad puede disminuir con el tiempo (Brink 2015, PCR de amplio espectro). Matiza la afirmación de SEN 2025 de que el antibiótico previo no influye. No da antibiograma.</p></td>
+</tr>
+<tr>
+<td data-source-cell="92-4-0"><p data-source-index="92"><strong>Lactato</strong></p></td>
+<td data-source-cell="92-4-1"><p data-source-index="92">Mejor que el recuento celular para separar MBA de meningitis aséptica</p></td>
+<td data-source-cell="92-4-2"><p data-source-index="92"><strong>Sensibilidad del 98 % sin antibiótico previo y del 49 % con él</strong>; también sube en la encefalitis herpética y tras crisis. <em>Especialmente útil tras neurocirugía, donde la pleocitosis es la norma (SEN 2025; capítulo 6)</em></p></td>
+</tr>
+<tr>
+<td data-source-cell="92-5-0"><p data-source-index="92"><strong>Antígeno neumocócico</strong> (SEN 2025)</p></td>
+<td data-source-cell="92-5-1"><p data-source-index="92">Sensibilidad y especificidad del 95‑99 %, con falsos negativos</p></td>
+<td data-source-cell="92-5-2"><p data-source-index="92"><em>—</em></p></td>
+</tr>
+<tr>
+<td data-source-cell="92-6-0"><p data-source-index="92"><strong>Aglutinación con látex</strong></p></td>
+<td data-source-cell="92-6-1"><p data-source-index="92"><strong>No recomendada</strong></p></td>
+<td data-source-cell="92-6-2"><p data-source-index="92">Aporta poco si hay Gram</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="93" class="source-empty"></p>
+<ul>
+<li data-source-index="94">Un LCR normal es muy raro, pero puede ser poco expresivo (ESCMID): el 17 % de las neumocócicas tiene &lt;100 células/µL, el 19 % de las meningocócicas &lt;1.000 (sobre todo si hay shock séptico) y <strong>en la meningitis por </strong><em><strong>Listeria</strong></em><strong> el LCR no es típico de MBA en el 26 %</strong>.</li>
+<li data-source-index="95">Si el LCR es anormal, hay que considerar también causas víricas, micobacterianas, fúngicas o no infecciosas (NICE 1.4.19).</li>
+</ul>
+<h3 data-source-index="96" id="sub-96"><span class="source-bookmark" id="doc-bookmark-11"></span><strong>5.3. </strong><strong>Neuroimagen</strong></h3>
+<p data-source-index="97">La TC o la RM son <strong>normales o muestran un realce leptomeníngeo difuso inespecífico</strong>. Sirven para buscar <strong>complicaciones</strong> (edema cerebral, hidrocefalia, infartos, trombosis venosa) y <strong>focos</strong> (otitis, sinusitis, absceso cerebral, empiema subdural). Ante un deterioro durante el ingreso, mejor RM (ESCMID; §8.2).</p>
+</section>
+<section class="chapter" id="cap-6" data-title="6. Tratamiento antibiótico empírico">
+<header class="chapter-heading"><h2 data-source-index="98"><span class="source-bookmark" id="doc-bookmark-12"></span><strong>6. </strong><strong>Tratamiento antibiótico empírico</strong></h2></header>
+<p data-source-index="99">Principios: <strong>antibiótico IV en &lt;1 h</strong>, a <strong>dosis meníngeas</strong>, preguntando por <strong>alergias</strong> y <strong>eligiendo la pauta según la edad, los factores de riesgo y la resistencia local</strong> (ESCMID, grado A). <strong>Consultar con Infecciosas o Microbiología</strong> (NICE 1.6.4), sobre todo si hay viaje reciente al extranjero (riesgo de resistencias) o colonización por enterobacterias resistentes a cefalosporinas. <em>Una MBA «decapitada» (antibiótico previo) se trata como una MBA (SEMES 2012). La ceftriaxona es incompatible con las soluciones con calcio (alerta de la MHRA citada por la NICE).</em></p>
+<h3 data-source-index="100" id="sub-100"><span class="source-bookmark" id="doc-bookmark-13"></span><strong>6.1. </strong><strong>Adulto ≤50 años SIN factores de riesgo de </strong><em><strong>Listeria</strong></em><strong>, o con fractura de base de cráneo</strong></h3>
+<p data-source-index="101">Cubrir neumococo y meningococo (+ <em>H. influenzae</em> en la fractura de base de cráneo).</p>
+<p data-source-index="102" class="source-callout"><strong>→ </strong><strong>PRIMERA ELECCIÓN</strong> (SEN 2025): <strong>VANCOMICINA + CEFALOSPORINA DE 3.ª GENERACIÓN (C3G)</strong>.</p>
+<ul>
+<li data-source-index="103"><strong>CEFTRIAXONA 2 g IV cada 12 h</strong> o <strong>CEFOTAXIMA 2 g IV cada 4 h</strong> (SEN 2025; la ESCMID admite cefotaxima cada 4‑6 h),</li>
+<li data-source-index="104"><strong>+ VANCOMICINA IV 2‑3 g/día repartidos cada 6‑12 h</strong> (SEN 2025, tabla 4), ajustada a las concentraciones séricas (<strong>valle de 15‑20 µg/mL</strong> según la ESCMID). Pautas por peso: 10‑20 mg/kg IV cada 8‑12 h en la MBA comunitaria (ESCMID 2016, tabla 4.1) y 15 mg/kg cada 8‑12 h en la meningitis nosocomial y situaciones como la fractura de base de cráneo (SEN 2025, tabla 5).</li>
+</ul>
+<p data-source-index="105">La vancomicina cubre el neumococo con sensibilidad disminuida a la C3G y <strong>se retira cuando el antibiograma confirma sensibilidad a la cefalosporina empleada con puntos de corte meníngeos (EUCAST 2026; §7).</strong> En la FJD, la resistencia del neumococo es ≈29 % a ampicilina y ≈12 % a cefotaxima, con puntos de corte meníngeos (informes internos de 2024, no limitados a infecciones del SNC). La SEN 2025 la justifica por la frecuencia creciente del neumococo resistente a penicilina, aunque en su tabla por edades (16‑50 años) la condiciona a que sea «zona de resistencias». La ESCMID la indica (o la rifampicina) <strong>cuando hay riesgo de sensibilidad disminuida del neumococo</strong> y sitúa a <strong>España, con Francia y Rumanía, entre los países con un 20‑50 % de sensibilidad disminuida a penicilina, frente a &lt;1 % en Países Bajos, Inglaterra, Dinamarca o Alemania</strong> (datos del ECDC de 2011). La NICE no la incluye.</p>
+<p data-source-index="106">Alternativas de la ESCMID (tabla 4.1): ceftriaxona <strong>4 g cada 24 h</strong> en lugar de 2 g cada 12 h, y <strong>rifampicina 300 mg cada 12 h en lugar de la vancomicina</strong>.</p>
+<p data-source-index="107" class="source-callout"><strong>→ </strong><strong>ALERGIA A BETALACTÁMICOS</strong> (NICE 1.6.16): preguntar por la reacción y <strong>consultar con Infecciosas</strong>. Si no fue grave, considerar <strong>ceftriaxona o cefotaxima</strong>; si fue grave (anafilaxia, dificultad respiratoria o angioedema), <strong>cloranfenicol</strong>, con la dosis pautada por Infecciosas.</p>
+<h3 data-source-index="108" id="sub-108"><span class="source-bookmark" id="doc-bookmark-14"></span><strong>6.2. </strong><strong>Adulto &gt;50 años o con factores de riesgo de </strong><em><strong>Listeria</strong></em></h3>
+<p data-source-index="109" class="source-callout"><strong>→ </strong><strong>PRIMERA ELECCIÓN</strong> (SEN 2025; ESCMID, tabla 4.1): <strong>VANCOMICINA + C3G + AMPICILINA 2 g IV cada 4 h</strong>. <em>La SEN 2025 la indica en los &gt;50 años, la inmunodepresión y el etilismo.</em></p>
+<p data-source-index="110">Factores de riesgo de <em>Listeria</em>: ver la tabla de la sección 3. <em><strong>Listeria</strong></em><strong> es intrínsecamente resistente a las cefalosporinas.</strong> La ESCMID advierte de que, en una serie holandesa, el 1,5 % de los &lt;50 años sin factores de riesgo tuvo <em>Listeria</em>, por lo que puede añadirse ampicilina a todos los adultos si se quiere cubrir esa posibilidad. La NICE no fija un corte de edad: añade amoxicilina IV si hay factores de riesgo, entre ellos la edad muy avanzada.</p>
+<p data-source-index="111" class="source-callout"><strong>→ </strong><strong>ALERGIA A BETALACTÁMICOS CON RIESGO DE LISTERIA</strong> (NICE 1.6.16): considerar <strong>COTRIMOXAZOL + C3G</strong> si la reacción no fue grave, o <strong>COTRIMOXAZOL + CLORANFENICOL</strong> si fue grave, con Infecciosas. Dosis meníngea de cotrimoxazol: 15‑20 mg/kg/día de trimetoprim, repartidos cada 8 h, IV en el tratamiento inicial.</p>
+<h3 data-source-index="112" id="sub-112"><span class="source-bookmark" id="doc-bookmark-15"></span><strong>6.3. </strong><strong>Inmunodeprimido (neutropenia, trasplante, quimioterapia, inmunosupresión intensa)</strong></h3>
+<p data-source-index="113" class="source-callout"><strong>→ </strong><strong>PAUTA DE REFERENCIA</strong>: <strong>VANCOMICINA + C3G + AMPICILINA</strong>, como en el apartado 6.2.</p>
+<p data-source-index="114"><strong>ATENCIÓN EN INMUNODEPRESIÓN INTENSA O NEUTROPENIA: </strong><strong>esta combinación, con ceftriaxona o cefotaxima, no cubre P. aeruginosa</strong>. Valorar desde el inicio la necesidad de cobertura antipseudomónica y frente a otros gramnegativos resistentes, individualizando con Infecciosas según el contexto, los antecedentes microbiológicos y la resistencia local (SEN 2025; EUCAST 2026).</p>
+<p data-source-index="115"><em>La SEN 2025 no establece una pauta diferenciada por intensidad de inmunosupresión y reconoce Pseudomonas y Klebsiella en enfermedades médicas avanzadas. La NICE NG240 excluye de su alcance a las personas con inmunodeficiencia.</em></p>
+<p data-source-index="116" class="source-callout"><em>Mensa 2026 propone en la inmunodepresión o comorbilidad significativa </em><em><strong>meropenem 2 g IV cada 8 h + ampicilina 2 g IV cada 4 h + vancomicina 15‑20 mg/kg IV cada 8 h</strong></em><em> (o linezolid 600 mg cada 8‑12 h) y recuerda </em><em>Pseudomonas</em><em> en la neutropenia (&lt;500/µL). Se sigue la SEN 2025.</em></p>
+<h3 data-source-index="117" id="sub-117"><span class="source-bookmark" id="doc-bookmark-16"></span><strong>6.4. </strong><strong>Neurocirugía previa o traumatismo craneal penetrante</strong></h3>
+<p data-source-index="118"><em>Es meningitis asociada a cuidados sanitarios (ver capítulo 6).</em></p>
+<p data-source-index="119" class="source-callout"><strong>→ </strong><strong>PRIMERA ELECCIÓN</strong></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 4 · Neurocirugía previa o traumatismo craneal penetrante">
+<table>
+<caption>Tabla 4 · Neurocirugía previa o traumatismo craneal penetrante</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="120-0-0"><p data-source-index="120"><strong>Componente</strong></p></th>
+<th scope="col" data-source-cell="120-0-1"><p data-source-index="120"><strong>Pauta</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="120-1-0"><p data-source-index="120"><strong>Base</strong></p></td>
+<td data-source-cell="120-1-1"><p data-source-index="120"><strong>VANCOMICINA 15 mg/kg IV cada 8‑12 h</strong></p></td>
+</tr>
+<tr>
+<td data-source-cell="120-2-0"><p data-source-index="120"><strong>Añadir UNO</strong></p></td>
+<td data-source-cell="120-2-1"><p data-source-index="120"><strong>CEFTAZIDIMA 2 g IV cada 8 h<br>o CEFEPIMA 2 g IV cada 8 h<br>o MEROPENEM 2 g IV cada 8 h</strong></p></td>
+</tr>
+<tr>
+<td data-source-cell="120-3-0"><p data-source-index="120"><strong>Si hay alergia a betalactámicos</strong></p></td>
+<td data-source-cell="120-3-1"><p data-source-index="120"><strong>Sustituir el betalactámico por UNO:<br>AZTREONAM 2 g IV cada 6‑8 h<br>o CIPROFLOXACINO 400 mg IV cada 8‑12 h</strong></p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="121" class="source-callout"><em>Duración, retirada de dispositivos y alternativas a la vancomicina: capítulo 6.</em></p>
+<h3 data-source-index="122" id="sub-122"><span class="source-bookmark" id="doc-bookmark-17"></span><strong>6.5. </strong><strong>¿Aciclovir empírico?</strong></h3>
+<p data-source-index="123" class="source-callout"><strong>NO DAR ACICLOVIR DE RUTINA</strong><strong> ante toda sospecha de MBA</strong>; la NICE lo reserva para una <strong>sospecha fuerte de encefalitis por VHS</strong> (1.6.7).</p>
+<p data-source-index="124" class="source-callout"><strong>→ </strong><strong>SI HAY SOSPECHA DE ENCEFALITIS VÍRICA:</strong> iniciar <strong>ACICLOVIR 10 mg/kg IV cada 8 h</strong> mientras se estudia la etiología. Valorar alteración del estado mental, crisis, focalidad y los hallazgos de LCR o neuroimagen. <strong>Una PCR inicial negativa no basta para suspenderlo si persiste una sospecha alta</strong>: ver los criterios de repetición y retirada en el capítulo 3.</p>
+<h3 data-source-index="125" id="sub-125"><span class="source-bookmark" id="doc-bookmark-18"></span><strong>6.6. </strong><strong>Dosis y penetración en el LCR</strong></h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 5 · Dosis y penetración en el LCR">
+<table>
+<caption>Tabla 5 · Dosis y penetración en el LCR</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="126-0-0"><p data-source-index="126"><strong>Antibiótico</strong></p></th>
+<th scope="col" data-source-cell="126-0-1"><p data-source-index="126"><strong>Dosis diaria del adulto (intervalo)</strong></p></th>
+<th scope="col" data-source-cell="126-0-2"><p data-source-index="126"><strong>Penetración en el LCR (%)*</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="126-1-0"><p data-source-index="126">Ampicilina</p></td>
+<td data-source-cell="126-1-1"><p data-source-index="126">12‑15 g/día (cada 4‑6 h)</p></td>
+<td data-source-cell="126-1-2"><p data-source-index="126">5‑10 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-2-0"><p data-source-index="126">Ceftriaxona</p></td>
+<td data-source-cell="126-2-1"><p data-source-index="126">4 g/día (cada 12 h)</p></td>
+<td data-source-cell="126-2-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-3-0"><p data-source-index="126">Cefotaxima</p></td>
+<td data-source-cell="126-3-1"><p data-source-index="126">12 g/día (cada 4 h)</p></td>
+<td data-source-cell="126-3-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-4-0"><p data-source-index="126">Ceftazidima</p></td>
+<td data-source-cell="126-4-1"><p data-source-index="126">6 g/día (cada 8 h)</p></td>
+<td data-source-cell="126-4-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-5-0"><p data-source-index="126">Cefepima</p></td>
+<td data-source-cell="126-5-1"><p data-source-index="126">4‑6 g/día (cada 8‑12 h)</p></td>
+<td data-source-cell="126-5-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-6-0"><p data-source-index="126">Cloxacilina</p></td>
+<td data-source-cell="126-6-1"><p data-source-index="126">4‑6 g/día (cada 4‑6 h)†</p></td>
+<td data-source-cell="126-6-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-7-0"><p data-source-index="126">Gentamicina</p></td>
+<td data-source-cell="126-7-1"><p data-source-index="126">6 mg/kg/día (cada 8 h)</p></td>
+<td data-source-cell="126-7-2"><p data-source-index="126">&lt;5 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-8-0"><p data-source-index="126">Linezolid</p></td>
+<td data-source-cell="126-8-1"><p data-source-index="126">1.200 mg/día (cada 12 h)</p></td>
+<td data-source-cell="126-8-2"><p data-source-index="126">≥20 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-9-0"><p data-source-index="126">Meropenem</p></td>
+<td data-source-cell="126-9-1"><p data-source-index="126">6 g/día (cada 8 h)</p></td>
+<td data-source-cell="126-9-2"><p data-source-index="126">5‑19 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-10-0"><p data-source-index="126">Metronidazol</p></td>
+<td data-source-cell="126-10-1"><p data-source-index="126">1.500‑2.000 mg/día (cada 8 h)</p></td>
+<td data-source-cell="126-10-2"><p data-source-index="126">≥20 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-11-0"><p data-source-index="126">Cotrimoxazol</p></td>
+<td data-source-cell="126-11-1"><p data-source-index="126">15‑20 mg/kg/día de trimetoprim (cada 8 h)</p></td>
+<td data-source-cell="126-11-2"><p data-source-index="126">≥20 %</p></td>
+</tr>
+<tr>
+<td data-source-cell="126-12-0"><p data-source-index="126">Vancomicina</p></td>
+<td data-source-cell="126-12-1"><p data-source-index="126">2‑3 g/día (cada 6‑12 h)</p></td>
+<td data-source-cell="126-12-2"><p data-source-index="126">11‑19 %</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="127" class="source-empty"></p>
+<p data-source-index="128">*Porcentaje del nivel plasmático que se alcanza en el LCR con las meninges inflamadas. La inflamación meníngea aumenta la permeabilidad de la barrera hematoencefálica y deja pasar fármacos que en condiciones normales apenas penetran, como los betalactámicos.</p>
+<p data-source-index="129">†La dosis de 4–6 g/día reproduce la tabla 4 de SEN 2025. Existe una discrepancia con la ficha técnica de Anaclosil, que incluye meningitis entre sus indicaciones y establece para el tratamiento curativo del adulto con función renal normal 2 g IV cada 4–6 h, según localización y gravedad. La ficha no presenta una pauta separada exclusiva de meningitis. No se ha demostrado una errata editorial de SEN; concretar la dosis con Infecciosas y Farmacia (CIMA, §§4.1–4.2).</p>
+</section>
+<section class="chapter" id="cap-7" data-title="7. Tratamiento dirigido y duración">
+<header class="chapter-heading"><h2 data-source-index="130"><span class="source-bookmark" id="doc-bookmark-19"></span><strong>7. </strong><strong>Tratamiento dirigido y duración</strong></h2></header>
+<p data-source-index="131">Ajustar según el Gram, la PCR múltiple, el cultivo y el antibiograma (ESCMID, grado A). Según el microorganismo identificado y su sensibilidad, retirar los componentes de la cobertura empírica que ya no sean necesarios.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 6 · Tratamiento dirigido y duración">
+<table>
+<caption>Tabla 6 · Tratamiento dirigido y duración</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="132-0-0"><p data-source-index="132"><strong>Germen</strong></p></th>
+<th scope="col" data-source-cell="132-0-1"><p data-source-index="132"><strong>Tratamiento dirigido</strong></p></th>
+<th scope="col" data-source-cell="132-0-2"><p data-source-index="132"><strong>Duración</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="132-1-0"><p data-source-index="132"><strong>Neumococo</strong></p></td>
+<td data-source-cell="132-1-1"><p data-source-index="132">Vancomicina + ceftriaxona/cefotaxima; retirar vancomicina si se confirma sensibilidad a la cefalosporina con puntos de corte meníngeos (EUCAST 2026: CMI ≤0,5 mg/L; §7).</p></td>
+<td data-source-cell="132-1-2"><p data-source-index="132"><strong>14 días</strong> (SEN 2025)</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-2-0"><p data-source-index="132"><strong>Meningococo</strong></p></td>
+<td data-source-cell="132-2-1"><p data-source-index="132">Penicilina G, ampicilina o C3G; <strong>C3G o cefepima si se sospecha resistencia a penicilina</strong></p></td>
+<td data-source-cell="132-2-2"><p data-source-index="132"><strong>7 días</strong> (SEN 2025)</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-3-0"><p data-source-index="132"><em><strong>H. influenzae</strong></em></p></td>
+<td data-source-cell="132-3-1"><p data-source-index="132">Ampicilina (SEN 2025); comprobar sensibilidad. <strong>C3G si produce betalactamasa</strong> (ESCMID 2016, tabla 4.2)</p></td>
+<td data-source-cell="132-3-2"><p data-source-index="132"><strong>7‑10 días</strong> (ESCMID 2016, tabla 4.2)</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-4-0"><p data-source-index="132"><em><strong>Listeria</strong></em></p></td>
+<td data-source-cell="132-4-1"><p data-source-index="132"><strong>Ampicilina</strong> (o penicilina G) <strong>+ gentamicina o cotrimoxazol</strong>; alternativa a la ampicilina: meropenem</p></td>
+<td data-source-cell="132-4-2"><p data-source-index="132"><strong>≥21 días</strong> (SEN 2025; ESCMID)</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-5-0"><p data-source-index="132"><em><strong>S. aureus</strong></em> (y <em>S. epidermidis</em>)</p></td>
+<td data-source-cell="132-5-1"><p data-source-index="132"><strong>Vancomicina ± rifampicina</strong>; alternativas según sensibilidad: cloxacilina, linezolid, meropenem, cotrimoxazol, clindamicina o daptomicina (SEN 2025). Retirar el dispositivo si lo hay (capítulo 6)</p></td>
+<td data-source-cell="132-5-2"><p data-source-index="132"><em><strong>S. aureus</strong></em><strong>: ≥14 días</strong> (ESCMID); para infección nosocomial o dispositivos, ver capítulo 6</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-6-0"><p data-source-index="132"><strong>Enterobacterales</strong></p></td>
+<td data-source-cell="132-6-1"><p data-source-index="132">Ceftriaxona; considerar cefotaxima si la ceftriaxona está contraindicada. Consultar con Infecciosas la alternativa de meropenem mientras se conoce la sensibilidad y revisar después según antibiograma (NICE 1.6.13).</p></td>
+<td data-source-cell="132-6-2"><p data-source-index="132">SEN: ≥21 días. NICE: 21 días si hay recuperación; consultar si no la hay.</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-7-0"><p data-source-index="132"><strong>Enterobacterales productores de BLEE u otras resistencias relevantes</strong></p></td>
+<td data-source-cell="132-7-1"><p data-source-index="132">No aplicar automáticamente la pauta anterior. Elegir un tratamiento activo para infección del SNC con Infecciosas/Microbiología.</p></td>
+<td data-source-cell="132-7-2"><p data-source-index="132">Referencia SEN para BGN: ≥21 días. Individualizar según microorganismo, respuesta y complicaciones.</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-8-0"><p data-source-index="132"><strong>P. aeruginosa y otros BGN no incluidos en Enterobacterales</strong></p></td>
+<td data-source-cell="132-8-1"><p data-source-index="132">Tratamiento específico según especie y antibiograma, con Infecciosas. Si la infección está asociada a cuidados sanitarios, seguir el capítulo 6.</p></td>
+<td data-source-cell="132-8-2"><p data-source-index="132">Referencia SEN para BGN: ≥21 días; individualizar según contexto. NICE 1.6.13 no establece una pauta para estos microorganismos.</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-9-0"><p data-source-index="132">Estreptococo del grupo B (<em>S. agalactiae</em>)</p></td>
+<td data-source-cell="132-9-1"><p data-source-index="132"><strong>Ampicilina</strong> (o penicilina G) <strong>+ gentamicina</strong> (SEN 2025)</p></td>
+<td data-source-cell="132-9-2"><p data-source-index="132"><strong>14 días</strong> (NICE)</p></td>
+</tr>
+<tr>
+<td data-source-cell="132-10-0"><p data-source-index="132"><strong>Sin germen identificado</strong> (LCR de MBA, cultivos y PCR negativos)</p></td>
+<td data-source-cell="132-10-1"><p data-source-index="132">Mantener la pauta empírica (ESCMID)</p></td>
+<td data-source-cell="132-10-2"><p data-source-index="132"><strong>≥14 días</strong> (ESCMID, grado A)</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="133"><em>Alergia a betalactámicos en meningitis por BGN asociada a cuidados sanitarios: SEN 2025 contempla aztreonam 2 g IV cada 6–8 h o ciprofloxacino 400 mg IV cada 8–12 h. No son alternativas universales: comprobar sensibilidad y decidir con Infecciosas (SEN 2025, p. 624; capítulo 6).</em></p>
+<p data-source-index="134"><strong>Comparación de duraciones entre guías</strong></p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 7 · Tratamiento dirigido y duración">
+<table>
+<caption>Tabla 7 · Tratamiento dirigido y duración</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="135-0-0"><p data-source-index="135"><strong>Germen</strong></p></th>
+<th scope="col" data-source-cell="135-0-1"><p data-source-index="135"><strong>Mensa 2026</strong></p></th>
+<th scope="col" data-source-cell="135-0-2"><p data-source-index="135"><strong>ESCMID 2016</strong></p></th>
+<th scope="col" data-source-cell="135-0-3"><p data-source-index="135"><strong>NICE 2024 (si hay recuperación)</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="135-1-0"><p data-source-index="135"><strong>Neumococo</strong></p></td>
+<td data-source-cell="135-1-1"><p data-source-index="135">10‑14 días</p></td>
+<td data-source-cell="135-1-2"><p data-source-index="135">10‑14 días</p></td>
+<td data-source-cell="135-1-3"><p data-source-index="135">10 días</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-2-0"><p data-source-index="135"><strong>Meningococo</strong></p></td>
+<td data-source-cell="135-2-1"><p data-source-index="135">7 días</p></td>
+<td data-source-cell="135-2-2"><p data-source-index="135">7 días</p></td>
+<td data-source-cell="135-2-3"><p data-source-index="135">5 días</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-3-0"><p data-source-index="135"><em><strong>H. influenzae</strong></em></p></td>
+<td data-source-cell="135-3-1"><p data-source-index="135">7 días</p></td>
+<td data-source-cell="135-3-2"><p data-source-index="135">7‑10 días</p></td>
+<td data-source-cell="135-3-3"><p data-source-index="135">7 días (hasta 10)</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-4-0"><p data-source-index="135"><em><strong>Listeria</strong></em></p></td>
+<td data-source-cell="135-4-1"><p data-source-index="135">21 días</p></td>
+<td data-source-cell="135-4-2"><p data-source-index="135">≥21 días</p></td>
+<td data-source-cell="135-4-3"><p data-source-index="135">21 días</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-5-0"><p data-source-index="135"><em><strong>S. aureus</strong></em> (y <em>S. epidermidis</em>)</p></td>
+<td data-source-cell="135-5-1"><p data-source-index="135">≥14 días para <em>S. aureus</em></p></td>
+<td data-source-cell="135-5-2"><p data-source-index="135">≥14 días para <em>S. aureus</em></p></td>
+<td data-source-cell="135-5-3"><p data-source-index="135">—</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-6-0"><p data-source-index="135">Enterobacterias y otros bacilos gramnegativos</p></td>
+<td data-source-cell="135-6-1"><p data-source-index="135">10‑14 días</p></td>
+<td data-source-cell="135-6-2"><p data-source-index="135">—</p></td>
+<td data-source-cell="135-6-3"><p data-source-index="135">21 días (Enterobacterales)</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-7-0"><p data-source-index="135">Estreptococo del grupo B (<em>S. agalactiae</em>)</p></td>
+<td data-source-cell="135-7-1"><p data-source-index="135">10‑14 días</p></td>
+<td data-source-cell="135-7-2"><p data-source-index="135">—</p></td>
+<td data-source-cell="135-7-3"><p data-source-index="135">14 días</p></td>
+</tr>
+<tr>
+<td data-source-cell="135-8-0"><p data-source-index="135"><strong>Sin germen identificado</strong> (LCR de MBA, cultivos y PCR negativos)</p></td>
+<td data-source-cell="135-8-1"><p data-source-index="135">≥10 días</p></td>
+<td data-source-cell="135-8-2"><p data-source-index="135">≥2 semanas</p></td>
+<td data-source-cell="135-8-3"><p data-source-index="135">10 días</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="136" class="source-empty"></p>
+<ul>
+<li data-source-index="137"><strong>No se recomiendan pautas cortas</strong> en el adulto europeo (ESCMID, grado D). El ensayo de 5 frente a 10 días se hizo en niños de Malawi y Pakistán y no es extrapolable (ESCMID). La NICE, en cambio, cita evidencia sin diferencias entre 5 y 10 días de ceftriaxona para Hib y meningococo, y recomienda 5 días para el meningococo.</li>
+<li data-source-index="138"><strong>Neumococo según la CMI</strong> (puntos de corte meníngeos EUCAST 2026, v16.1):</li>
+</ul>
+<ul>
+<li data-source-index="139">Bencilpenicilina: sensible con CMI ≤0,06 mg/L y resistente con CMI &gt;0,06 mg/L. Para neumococo sensible a penicilina, ESCMID 2016 propone penicilina o amoxicilina; ajustar al antibiograma.</li>
+<li data-source-index="140"><strong>Ceftriaxona y cefotaxima: sensibles con CMI ≤0,5 mg/L</strong>. Retirar vancomicina cuando se confirme sensibilidad a la cefalosporina empleada para tratar la meningitis.</li>
+<li data-source-index="141"><strong>Ceftriaxona y cefotaxima: resistentes con CMI &gt;0,5 mg/L</strong>. Concretar la pauta con Infecciosas según el antibiograma. Para neumococo resistente a C3G, ESCMID 2016 contempla vancomicina + rifampicina, vancomicina + C3G o rifampicina + C3G, con ceftriaxona 2 g cada 12 h o cefotaxima 2–3 g cada 6 h.</li>
+</ul>
+<p data-source-index="142"><em>Los umbrales de ESCMID 2016 (tabla 4.2: penicilina &lt;0,1 µg/mL; C3G &lt;2/≥2 µg/mL) son históricos y no deben utilizarse para decidir la retirada de vancomicina con criterios EUCAST 2026. µg/mL y mg/L son unidades equivalentes.</em></p>
+<ul>
+<li data-source-index="143"><em><strong>Listeria</strong></em>: la gentamicina «puede considerarse», con precaución por el riesgo de fracaso renal (ESCMID). Alternativas: cotrimoxazol, moxifloxacino, meropenem, linezolid (ESCMID). La NICE propone valorar, consultando antes, añadir cotrimoxazol los primeros 7 días.</li>
+<li data-source-index="144"><em><strong>S. aureus</strong></em>: la ESCMID 2016 (tabla 4.2, que no incluye <em>S. epidermidis</em>) recomienda <strong>flucloxacilina, nafcilina u oxacilina si es sensible a meticilina</strong> y <strong>vancomicina si es resistente</strong>. En la FJD, el 30 % de <em>S. aureus</em> es resistente a meticilina (informes internos de 2024). <strong>Buscar endocarditis o absceso epidural espinal</strong>, que pueden requerir cirugía y más tratamiento (ESCMID). Existe una discrepancia entre la dosis de cloxacilina de la tabla SEN y la ficha técnica de Anaclosil (§6.6).</li>
+<li data-source-index="145"><em>H. influenzae</em>: la SEN 2025 propone ampicilina sin precisar sensibilidad; la ESCMID 2016 distingue las cepas productoras de betalactamasa y las resistentes a ampicilina. Comprobar el antibiograma antes de ajustar la pauta (resistencia a ampicilina de <em>H. influenzae</em> en la FJD: ≈9 %, informes internos de 2024).</li>
+<li data-source-index="146">Estreptococo del grupo B: la NICE propone C3G; se sigue la SEN 2025. La duración de la tabla es la de la NICE (14 días); Mensa 2026 da 10‑14 días.</li>
+<li data-source-index="147">Sin germen identificado: se sigue la ESCMID (≥2 semanas), porque la SEN 2025 solo da la duración general de 10‑14 días; Mensa 2026 propone ≥10 días y la NICE, 10 días.</li>
+<li data-source-index="148">Enterobacterias: la NICE reconoce que los 21 días no se basan en evidencia (podrían derivar del principio de 14 días tras esterilizar el LCR); la SEN 2025 los justifica por la tasa de recidivas. Mensa 2026 da 10‑14 días.</li>
+<li data-source-index="149"><em>Meningococo: si no hay recuperación al terminar la pauta, consultar con Infecciosas (NICE).</em></li>
+</ul>
+</section>
+<section class="chapter" id="cap-8" data-title="8. Tratamiento adyuvante">
+<header class="chapter-heading"><h2 data-source-index="150"><span class="source-bookmark" id="doc-bookmark-20"></span><strong>8. </strong><strong>Tratamiento adyuvante</strong></h2></header>
+<h3 data-source-index="151" id="sub-151"><span class="source-bookmark" id="doc-bookmark-21"></span><strong>8.1. </strong><strong>Dexametasona</strong></h3>
+<p data-source-index="152" class="source-callout"><strong>→ </strong><strong>PAUTA</strong>: <strong>DEXAMETASONA 10 mg IV cada 6 h durante 4 días</strong>, con la <strong>primera dosis antes o junto con la primera dosis de antibiótico</strong> (SEN 2025; ESCMID, grado A en países de renta alta).</p>
+<p data-source-index="153" class="source-callout"><em>Mensa 2026: propone en el adulto </em><em><strong>6‑10 mg IV cada 6 h durante 2‑4 días</strong></em><em>, especialmente en neumococo o H. influenzae, con inicio antes del primer antibiótico. La pauta de la SEN 2025 está dentro de ese intervalo.</em></p>
+<ul>
+<li data-source-index="154"><strong>Indicación</strong>: <strong>en todos los casos de meningitis purulenta</strong> (SEN 2025); sospecha fuerte o confirmación (NICE 1.8.1).</li>
+<li data-source-index="155"><strong>Si ya se ha dado el antibiótico</strong>: la SEN 2025 recoge que <strong>«algunos autores» amplían la ventana hasta un máximo de 4 h</strong>. <em>Mensa 2026: el beneficio disminuye significativamente si se inicia </em><em><strong>&gt;4 h</strong></em><em> después. La ESCMID 2016 permite iniciarla hasta 4 h (grado C, por consenso). La NICE (1.8.5) indica administrarla cuanto antes si el retraso es </em><em><strong>&lt;12 h</strong></em><em> y consultar con Infecciosas si es </em><em><strong>&gt;12 h</strong></em><em>.</em></li>
+<li data-source-index="156"><strong>Cuándo se mantiene</strong>: <strong>SOLO si se confirma NEUMOCOCO o </strong><em><strong>H. INFLUENZAE</strong></em> (ESCMID, grado B; NICE 1.8.3). <strong>Suspenderla en el resto</strong>, incluidos <em>Listeria</em> y meningococo, y si se descarta la MBA. <em>Algunos expertos la mantienen con cualquier germen (ESCMID). Si no se identifica el germen, consultar con Infecciosas (NICE 1.8.4).</em></li>
+<li data-source-index="157"><strong>Infartos tardíos</strong>: se ha descrito una posible relación con la dexametasona adyuvante. <em>Mensa 2026 describe una </em><em><strong>vasculopatía cerebral retardada en cerca del 10 % de los adultos con meningitis neumocócica</strong></em><em>: tras mejoría inicial y suspensión de los corticoides puede aparecer deterioro neurológico repentino con reaparición de fiebre, sin otra causa aparente. En esos casos propone prolongar los corticoides </em><em><strong>varias semanas</strong></em><em>, sin concretar pauta ni descenso.</em></li>
+<li data-source-index="158"><strong>Enfermedad meningocócica (sepsis) sin meningitis</strong>: <strong>no dar corticoides de rutina</strong>; solo <strong>dosis sustitutivas</strong> en el shock que no responde a vasopresores a dosis altas (NICE 1.8.6‑1.8.7). <em>La SEMES 2012 propone hidrocortisona 50 mg cada 6 h + fludrocortisona 50 µg/día en el shock con insuficiencia suprarrenal.</em></li>
+</ul>
+<p data-source-index="159"><em>Evidencia (resumida por las guías):</em></p>
+<ul>
+<li data-source-index="160"><em>La </em><em><strong>ESCMID</strong></em><em> resume la revisión Cochrane (25 ECA, 4.121 pacientes): los corticoides </em><em><strong>reducen la hipoacusia y las secuelas neurológicas, pero no la mortalidad global</strong></em><em>. </em><em><strong>Sí reducen la mortalidad en la meningitis neumocócica</strong></em><em>; en la de H. influenzae el efecto más claro es sobre la hipoacusia; en la meningocócica no se demostró efecto. </em><em><strong>El beneficio aparece en los países de renta alta y no en los de renta baja</strong></em><em>. La revisión Cochrane 2015 encontró más fiebre recurrente con corticoides (RR 1,27; IC95% 1,09–1,47), sin diferencias detectadas en otros efectos adversos. Esta estimación procede del análisis conjunto de niños y adultos, no exclusivamente de adultos.</em></li>
+<li data-source-index="161"><em>Según la </em><em><strong>NICE</strong></em><em>, en adultos la dexametasona a dosis altas </em><em><strong>redujo la mortalidad y la hipoacusia</strong></em><em>.</em></li>
+<li data-source-index="162"><em>Un metaanálisis de datos individuales mostró que reduce la hipoacusia </em><em><strong>tanto si se da antes como después del antibiótico</strong></em><em> (ESCMID).</em></li>
+<li data-source-index="163"><em>En la meningitis meningocócica del adulto es </em><em><strong>segura</strong></em><em>, pero no redujo significativamente la hipoacusia ni la mortalidad (ESCMID).</em></li>
+</ul>
+<h3 data-source-index="164" id="sub-164"><span class="source-bookmark" id="doc-bookmark-22"></span><strong>8.2. </strong><strong>Soporte</strong></h3>
+<ul>
+<li data-source-index="165"><strong>Soporte vital primero</strong>: vía aérea y oxigenación, <strong>fluidoterapia precoz y vasoactivos</strong> si hay shock séptico, corrección de la coagulopatía y de las complicaciones metabólicas; <strong>valorar UCI según la gravedad</strong>.</li>
+<li data-source-index="166"><strong>Líquidos de mantenimiento, sin restricción de rutina</strong>, y vigilar los electrolitos (sodio por el SIADH) (NICE 1.9.1). Por vía oral o enteral si se toleran (NICE 1.9.2). <em>En la evidencia de la NICE (en niños), restringir líquidos aumentó el deterioro neurológico y la epilepsia.</em></li>
+<li data-source-index="167"><strong>Fiebre elevada</strong>: tratarla con <strong>paracetamol</strong> (Mensa 2026). <em>La ESCMID 2016 no recomienda el paracetamol como adyuvante rutinario para mejorar el pronóstico de la MBA (grado D).</em></li>
+<li data-source-index="168"><strong>Analgesia y antieméticos</strong> según la situación clínica; monitorizar PA, FC, FR, temperatura y SatO₂ (SEMES 2012).</li>
+<li data-source-index="169"><strong>NO usar</strong> inmunoglobulinas, heparina ni proteína C activada como tratamiento adyuvante rutinario de la meningitis bacteriana (ESCMID 2016, grado D).</li>
+<li data-source-index="170"><strong>Trombosis de senos venosos asociada a meningitis: </strong>ESCMID 2016 considera que, durante la fase aguda, el riesgo de hemorragia cerebral supera el posible beneficio de anticoagular. La evidencia posterior es observacional y no establece la eficacia ni la seguridad de la anticoagulación en esta situación; su indicación requiere valoración especializada individualizada (Deliran 2020). No extrapolar estos datos a la vasculopatía o los infartos cerebrales tardíos (§8.1).</li>
+<li data-source-index="171"><strong>Anticoagulantes previos</strong>: en toda MBA, <strong>considerar retirarlos</strong> durante la fase aguda, por el riesgo de hemorragia intracerebral (Mensa 2026; ESCMID).</li>
+<li data-source-index="172"><strong>No repetir la PL de rutina</strong> durante la evolución. Ante un deterioro: TC o RM (mejor RM), EEG y nueva PL solo en casos seleccionados (ESCMID).</li>
+<li data-source-index="173"><strong>PRECAUCIONES ESTÁNDAR Y DE GOTAS ante sospecha o confirmación de meningitis por meningococo o H. influenzae tipo b, hasta 24 h desde el inicio de tratamiento antibiótico eficaz</strong>. En las demás etiologías, mantener las precauciones estándar y añadir las medidas específicas que correspondan (CDC, Appendix A; precisión respecto a SEN 2025).</li>
+</ul>
+<h4 data-source-index="174" id="sub-174"><strong>8.2.1. Hipertensión intracraneal en la MBA</strong></h4>
+<ol start="1">
+<li data-source-index="175"><strong>Medidas iniciales.</strong> Ante sospecha de HTIC, <strong>elevar la cabecera 30‑45°</strong>. Mensa añade <strong>mantener el sodio en valores normales y controlar la presión arterial</strong>; también propone <strong>albúmina en torno a 40 g/L</strong> (Mensa 2026).</li>
+<li data-source-index="176"><strong>Monitorización.</strong> Si hay clínica de HTIC, <strong>considerar un transductor de presión intracraneal</strong> (Mensa 2026). <em>La NICE desaconseja la monitorización invasiva rutinaria y pide valoración especializada ante HTIC o hidrocefalia (NICE 1.9.6‑1.9.7); la ESCMID 2016 considera que la monitorización y el tratamiento de la PIC o de la perfusión cerebral pueden salvar la vida en pacientes seleccionados, pero no los recomienda de forma sistemática por evidencia insuficiente y posibles daños (grado C).</em></li>
+<li data-source-index="177"><strong>Tratamiento de la HTIC.</strong> <strong>Manitol:</strong> se sigue la ESCMID 2016, que <strong>no recomienda su uso adyuvante rutinario (grado D)</strong> y no establece una pauta de rescate ni una dosis. La NICE solo contempla los osmóticos como medida temporal ante HTIC con riesgo de herniación, con consulta urgente a UCI (1.9.4‑1.9.5). En cambio, la SEN 2025 permite valorar manitol IV y Mensa 2026 recoge, ante HTIC, <strong>manitol 1‑2 g/kg IV en 30‑60 min</strong>. <strong>Hiperventilación:</strong> la SEN 2025 permite considerarla y Mensa 2026 propone <strong>ventilación mecánica con una PaCO₂ de 25‑30 mmHg</strong>, sin concretar la duración; la ESCMID no da pauta ni objetivo de PaCO₂. No es una medida sostenida ni de rutina.</li>
+<li data-source-index="178"><strong>Manejo especializado.</strong> Valorar con UCI y Neurocirugía las medidas dirigidas a la PIC y el drenaje si existe hidrocefalia (§8.2.2; NICE 1.9.5‑1.9.7; ESCMID 2016). <strong>No usar hipotermia terapéutica</strong> (contraindicada: Mensa 2026; ESCMID 2016, por exceso de mortalidad) ni <strong>glicerol</strong> (contraindicado: ESCMID 2016; NICE 1.9.3).</li>
+</ol>
+<p data-source-index="179"><strong>HTIC criptocócica:</strong> manejo específico, con PL evacuadoras (capítulo 7, §3.1.1).</p>
+<h4 data-source-index="180" id="sub-180"><strong>8.2.2. Hidrocefalia</strong></h4>
+<p data-source-index="181">Se debe a la obstrucción de las cisternas basales por el exudado inflamatorio. <strong>Valorar Neurocirugía cuando la hidrocefalia es clínicamente relevante</strong> (ESCMID 2016, tabla 4.5):</p>
+<ul>
+<li data-source-index="182"><strong>Obstructiva</strong>: <strong>drenaje ventricular externo</strong> (Mensa 2026; ESCMID 2016).</li>
+<li data-source-index="183"><strong>Comunicante</strong>: pueden considerarse <strong>PL repetidas o drenaje lumbar externo</strong> (Mensa 2026; ESCMID 2016), tras valorar las contraindicaciones y la seguridad de la vía lumbar (§4.2). <em>La ESCMID las contempla en pacientes despiertos que puedan monitorizarse clínicamente y advierte que pueden no ser necesarias.</em></li>
+</ul>
+<h4 data-source-index="184" id="sub-184"><strong>8.2.3. Crisis epilépticas</strong></h4>
+<p data-source-index="185">Las crisis se deben a la inflamación cortical y son algo más frecuentes en la meningitis neumocócica; las precoces y el estado epiléptico son factores de mal pronóstico.</p>
+<p data-source-index="186" class="source-callout"><em><strong>Mensa 2026:</strong></em><em> en meningitis neumocócica propone </em><em><strong>considerar</strong></em><em> profilaxis, no administrarla de forma universal. Pautas: </em><em><strong>levetiracetam 20 mg/kg IV en 15 min, seguido de 500 mg cada 12 h</strong></em><em> (sin especificar la vía de mantenimiento), o </em><em><strong>fenitoína (difenilhidantoína), carga de 18 mg/kg en solución salina a 50 mg/min</strong></em><em>, reduciendo la velocidad a </em><em><strong>25 mg/min en ancianos o con cardiopatía</strong></em><em>, seguida de </em><em><strong>2 mg/kg IV cada 8 h</strong></em><em>. No se especifica duración de la profilaxis. </em><em><strong>Discrepancia:</strong></em><em> la ESCMID 2016 desaconseja la profilaxis rutinaria (grado D).</em></p>
+<h3 data-source-index="187" id="sub-187"><span class="source-bookmark" id="doc-bookmark-23"></span><strong>8.3. </strong><strong>Complicaciones del adulto (ESCMID 2016, tabla 4.5)</strong></h3>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Tabla 8 · Complicaciones del adulto (ESCMID 2016, tabla 4.5)">
+<table>
+<caption>Tabla 8 · Complicaciones del adulto (ESCMID 2016, tabla 4.5)</caption>
+<thead>
+<tr>
+<th scope="col" data-source-cell="188-0-0"><p data-source-index="188"><strong>Complicación</strong></p></th>
+<th scope="col" data-source-cell="188-0-1"><p data-source-index="188"><strong>Frecuencia</strong></p></th>
+<th scope="col" data-source-cell="188-0-2"><p data-source-index="188"><strong>Actuación</strong></p></th>
+</tr>
+</thead><tbody>
+<tr>
+<td data-source-cell="188-1-0"><p data-source-index="188">Infarto isquémico</p></td>
+<td data-source-cell="188-1-1"><p data-source-index="188">14‑25 %</p></td>
+<td data-source-cell="188-1-2"><p data-source-index="188">TC o RM; sin tratamiento específico</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-2-0"><p data-source-index="188">Crisis epilépticas</p></td>
+<td data-source-cell="188-2-1"><p data-source-index="188">17 %</p></td>
+<td data-source-cell="188-2-2"><p data-source-index="188">TC o RM; EEG si no son evidentes; antiepilépticos</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-3-0"><p data-source-index="188">Sepsis grave</p></td>
+<td data-source-cell="188-3-1"><p data-source-index="188">15 %</p></td>
+<td data-source-cell="188-3-2"><p data-source-index="188">Buscar otros focos (neumonía, endocarditis); manejo de la sepsis y UCI</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-4-0"><p data-source-index="188"><strong>Hipoacusia</strong></p></td>
+<td data-source-cell="188-4-1"><p data-source-index="188"><strong>17‑22 %</strong></p></td>
+<td data-source-cell="188-4-2"><p data-source-index="188">Audiometría; implante coclear</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-5-0"><p data-source-index="188">Hidrocefalia</p></td>
+<td data-source-cell="188-5-1"><p data-source-index="188">3‑5 %</p></td>
+<td data-source-cell="188-5-2"><p data-source-index="188">Valoración de drenaje si es clínicamente relevante; modalidades en §8.2.2</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-6-0"><p data-source-index="188">Hemorragia cerebral</p></td>
+<td data-source-cell="188-6-1"><p data-source-index="188">3 %</p></td>
+<td data-source-cell="188-6-2"><p data-source-index="188">Valorar neurocirugía</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-7-0"><p data-source-index="188">Empiema subdural</p></td>
+<td data-source-cell="188-7-1"><p data-source-index="188">3 %</p></td>
+<td data-source-cell="188-7-2"><p data-source-index="188">Valorar neurocirugía</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-8-0"><p data-source-index="188">Absceso cerebral</p></td>
+<td data-source-cell="188-8-1"><p data-source-index="188">2 %</p></td>
+<td data-source-cell="188-8-2"><p data-source-index="188">Valorar neurocirugía</p></td>
+</tr>
+<tr>
+<td data-source-cell="188-9-0"><p data-source-index="188">Trombosis de senos</p></td>
+<td data-source-cell="188-9-1"><p data-source-index="188">1 %</p></td>
+<td data-source-cell="188-9-2"><p data-source-index="188">Sin tratamiento de eficacia demostrada</p></td>
+</tr>
+</tbody>
+</table></div>
+<p data-source-index="189" class="source-empty"></p>
+<p data-source-index="190" class="source-callout"><em>Otras complicaciones: síndrome de Waterhouse-Friderichsen, CID, SIADH y parálisis de pares craneales.</em><em> Mecanismo de las principales: crisis por inflamación cortical, infartos por arteritis oclusiva, hidrocefalia por obstrucción de las cisternas basales por el exudado y edema cerebral difuso; la hiponatremia se debe al SIADH. Crisis epilépticas: §8.2.3; complicaciones de la PL: capítulo 8.</em></p>
+<p data-source-index="191" class="source-callout"><em>Mensa 2026: el empiema subdural o el absceso cerebral suelen requerir intervención quirúrgica. Manejo específico: capítulos 4 (absceso cerebral) y 5 (infecciones parameníngeas).</em></p>
+</section>
+<section class="chapter" id="cap-9" data-title="9. Criterios de ingreso">
+<header class="chapter-heading"><h2 data-source-index="192"><span class="source-bookmark" id="doc-bookmark-24"></span><strong>9. </strong><strong>Criterios de ingreso</strong></h2></header>
+<ul>
+<li data-source-index="193"><strong>Todo paciente con MBA ingresa</strong> (SEMES 2012).</li>
+<li data-source-index="194"><strong>UCI</strong>: deterioro neurológico o <strong>GCS &lt;11</strong>, crisis, <strong>shock séptico</strong>, CID, signos de HTIC o necesidad de intubación y ventilación mecánica (SEMES 2012).</li>
+<li data-source-index="195"><strong>Observación en urgencias</strong> (SEMES 2012):</li>
+</ul>
+<ul>
+<li data-source-index="196">LCR no concluyente: vigilancia.</li>
+<li data-source-index="197">Síndrome meníngeo sin diagnóstico confirmado, con estabilidad hemodinámica y neurológica.</li>
+<li data-source-index="198">Tras una PL en urgencias, 4‑8 h de observación antes del alta.</li>
+</ul>
+<ul>
+<li data-source-index="199">Meningitis vírica con diagnóstico seguro y buena situación clínica: observación (SEMES 2012). Si persiste la sospecha de MBA, iniciar el tratamiento empírico sin demoras y consultar con Infecciosas (ESCMID 2016; NICE 1.6.8).</li>
+<li data-source-index="200">Alta sin diagnóstico confirmado: explicar qué síntomas vigilar y pedir que vuelva si aparecen síntomas nuevos, un exantema que no desaparece a la presión o empeoramiento (NICE 1.1.16, 1.3.2).</li>
+</ul>
+</section>
+<section class="chapter" id="cap-10" data-title="10. Profilaxis de contactos y salud pública">
+<header class="chapter-heading"><h2 data-source-index="201"><span class="source-bookmark" id="doc-bookmark-25"></span><strong>10. </strong><strong>Profilaxis de contactos y salud pública</strong></h2></header>
+<p data-source-index="202"><strong>Avisar a Salud Pública (Sanidad) y a Medicina Preventiva</strong> ante toda MBA, sobre todo si se sospecha meningococo (SEMES 2012).</p>
+<p data-source-index="203"><strong>¿A quién? (meningococo)</strong> (ESCMID, grado A; SEMES 2012):</p>
+<ul>
+<li data-source-index="204"><strong>Convivientes y contactos íntimos o diarios</strong>: domicilio, habitación, guardería.</li>
+<li data-source-index="205"><strong>Cualquiera expuesto directamente a secreciones orales</strong> del paciente.</li>
+<li data-source-index="206"><strong>No convivientes con contacto muy próximo y repetido</strong>: &gt;4 h/día, o haber dormido en la misma habitación en los 10 días previos.</li>
+<li data-source-index="207"><strong>Personal sanitario expuesto a secreciones nasofaríngeas</strong> o al LCR del paciente.</li>
+</ul>
+<p data-source-index="208" class="source-callout"><strong>→ </strong><strong>QUIMIOPROFILAXIS DEL MENINGOCOCO</strong> (ESCMID, grado A), <strong>en las primeras 24 h</strong> (ESCMID):</p>
+<ul>
+<li data-source-index="209"><strong>CIPROFLOXACINO 500 mg VO en dosis única</strong> (en &gt;16 años; <em>no recomendable en la embarazada</em>), o</li>
+<li data-source-index="210"><strong>CEFTRIAXONA 250 mg IM en dosis única</strong> (<strong>de elección en la embarazada</strong>; 125 mg en &lt;16 años), o</li>
+<li data-source-index="211"><strong>RIFAMPICINA 600 mg VO cada 12 h durante 2 días</strong>. <strong>En embarazadas, preferir ceftriaxona 250 mg IM en dosis única</strong> (SEN y ESCMID). Existe discrepancia sobre rifampicina: la expresión de SEN «a partir del primer trimestre» es ambigua; ESCMID 2016 contempla su uso después de los primeros tres meses, mientras que CDC no la recomienda durante el embarazo para esta quimioprofilaxis.</li>
+</ul>
+<p data-source-index="212"><strong>El propio paciente</strong>: si se ha tratado con <strong>penicilina</strong>, necesita una pauta erradicadora antes del alta; <strong>si ha recibido ceftriaxona IV, no</strong> (ESCMID). <em>Mensa 2026 coincide en que la penicilina no elimina N. meningitidis de la faringe.</em></p>
+<p data-source-index="213">Evidencia (resumida por la ESCMID): según la revisión Cochrane, <strong>ceftriaxona, rifampicina y ciprofloxacino son los más eficaces</strong> para prevenir casos secundarios y erradicar el meningococo de la nasofaringe. El riesgo de enfermedad meningocócica de los contactos cercanos está multiplicado por <strong>400‑800</strong>, sobre todo en los convivientes.</p>
+<p data-source-index="214"><strong>H. influenzae tipo b: coordinar la quimioprofilaxis con Salud Pública.</strong> Según CDC, se indica a todos los convivientes cuando hay en el domicilio un menor de 4 años sin vacunación completa frente a Hib o un menor de 18 años inmunodeprimido, independientemente de su vacunación. Estos criterios precisan la indicación general de SEN 2025.</p>
+<p data-source-index="215"><strong>Caso índice: </strong>no indicar profilaxis adicional de forma automática. Si recibió ceftriaxona o cefotaxima, CDC no la considera necesaria. Su recomendación de rifampicina tras otros tratamientos se refiere a menores de 2 años; para el adulto índice tratado con otros antibióticos, seguir el protocolo de Salud Pública.</p>
+<p data-source-index="216"><strong>Cuando la profilaxis de Hib esté indicada en adultos: RIFAMPICINA 600 mg VO cada 24 h durante 4 días</strong> (SEMES 2012).</p>
+<p data-source-index="217"><strong>Neumococo</strong>: no precisa profilaxis de contactos.</p>
+</section>
+<section class="chapter" id="cap-11" data-title="11. Estudio de predisposición, vacunación y seguimiento">
+<header class="chapter-heading"><h2 data-source-index="218"><span class="source-bookmark" id="doc-bookmark-26"></span><strong>11. </strong><strong>Estudio de predisposición, vacunación y seguimiento</strong></h2></header>
+<ul>
+<li data-source-index="219"><strong>Foco ORL crónico</strong>: tras la curación del episodio agudo, <strong>considerar la necesidad de tratamiento quirúrgico</strong> de mastoiditis, otitis media o sinusitis crónicas como posible origen de la meningitis (Mensa 2026).</li>
+<li data-source-index="220"><strong>Preguntar</strong> por traumatismo craneal, cirugía o fístula de LCR, vacunación y fármacos inmunosupresores, incluidos los <strong>inhibidores del complemento</strong> (NICE 1.10.5).</li>
+<li data-source-index="221"><strong>Meningitis recurrente</strong>: pedir valoración radiológica especializada para buscar una fístula de LCR, hacer serología de VIH y estudiar la inmunidad (NICE 1.14.3‑1.14.6).</li>
+<li data-source-index="222"><strong>Vacuna antineumocócica tras una meningitis neumocócica</strong> y en la fístula de LCR, junto con la reparación de la duramadre (ESCMID, grado B). En la fístula, valorar también vacunar frente a Hib y meningococo.</li>
+<li data-source-index="223"><strong>Vacunación antineumocócica del adulto en la Comunidad de Madrid (2026): </strong>vacunación sistemática desde los 60 años, con una dosis de VNC20 si no han recibido previamente ninguna vacuna antineumocócica. En adultos menores de 60 años con condiciones de riesgo, o cuando exista vacunación previa, aplicar la pauta autonómica correspondiente según vacunas recibidas, fechas y grupo de riesgo (calendario de Madrid 2026, pp. 20–21). La alternativa VNC13 seguida de VNP23 descrita por SEN 2025 no debe presentarse como opción inicial indistinta en Madrid. Frente al meningococo hay vacunas contra el C, la tetravalente ACWY (a los 12 años en el calendario español desde 2019, en sustitución de la del serogrupo C) y dos contra el B (4CMenB y MenB-fHbp). En Europa, los serogrupos B e Y son hoy los más frecuentes. Para las recomendaciones vigentes en adultos, consultar las del Ministerio de Sanidad y las de cada comunidad autónoma.</li>
+<li data-source-index="224"><strong>AUDIOMETRÍA durante el ingreso</strong> (ESCMID, grado A), o en las <strong>4 semanas siguientes</strong> a que el paciente esté en condiciones de hacerla, preferiblemente antes del alta (NICE 1.12.7). Si hay hipoacusia, derivar a ORL de un centro con implante coclear (ESCMID), <strong>de forma urgente si es grave o profunda</strong> (NICE 1.12.8): actuar pronto evita que la cóclea se osifique y deje de servir el implante (ESCMID).</li>
+<li data-source-index="225"><strong>Revisión por un médico del hospital a las 4–6 semanas del alta</strong> (NICE 1.13.2). Si toma antiepilépticos, <strong>revisar el tratamiento a los 3 meses del alta hospitalaria</strong> con un profesional con experiencia en epilepsia (NICE 1.12.4); esta revisión no implica su retirada automática.</li>
+<li data-source-index="226"><strong>Evaluación neuropsicológica</strong> solo si se sospecha deterioro cognitivo (ESCMID, grado B). Informar al paciente de las posibles secuelas: dificultad de concentración, enlentecimiento y problemas de memoria (ESCMID).</li>
+</ul>
+</section>
+<section class="chapter" id="referencias" data-title="Referencias">
+<header class="chapter-heading"><h2 data-source-index="227"><span class="source-bookmark" id="doc-bookmark-27"></span><strong>Referencias</strong></h2></header>
+<ol start="1">
+<li data-source-index="228">García-Moncó Carra JC, Rodrigo Armenteros P, Erburu Iriarte M. Infecciones bacterianas. En: Manual del residente de neurología. Ediciones SEN; 2025. p. 619‑31.</li>
+</ol>
+<p data-source-index="229"><em><strong>Nivel 1: referencia SEN principal.</strong></em> <em>Manual formativo de expertos, sin grados de recomendación; varias tablas están adaptadas del Farreras-Rozman (2023) y su bibliografía se consultó en 2023. Aporta:</em></p>
+<ul>
+<li data-source-index="230"><em>Clínica con la frecuencia de cada dato y pistas de etiología (ictus y laberintitis en el neumococo, romboencefalitis en Listeria, artritis en el meningococo).</em></li>
+<li data-source-index="231"><em>Criterios de TC obligatoria antes de la PL (la recomienda en general, pero solo la exige con riesgo de herniación).</em></li>
+<li data-source-index="232"><em>Perfil del LCR y umbrales que hacen muy probable la MBA; antígeno neumocócico; factores de mal pronóstico.</em></li>
+<li data-source-index="233"><em>Pauta empírica (C3G + vancomicina ± ampicilina), pauta nosocomial con alternativas en la alergia (aztreonam o ciprofloxacino) y tabla de dosis y penetración en el LCR.</em></li>
+<li data-source-index="234"><em>Tratamiento dirigido por germen y duración (14 días en el neumococo; ≥3 semanas en Listeria y gramnegativos).</em></li>
+<li data-source-index="235"><em>Dexametasona mantenida en el neumococo y H. influenzae; aislamiento y quimioprofilaxis, con las limitaciones y discrepancias señaladas en el texto para Hib y embarazo; vacunación del adulto, actualizada al protocolo autonómico.</em></li>
+<li data-source-index="236"><em>Posibles erratas y datos dudosos: </em><em>ampicilina para Hib sin precisar sensibilidad; glucorraquia &lt;45 mg/dL como umbral de MBA «particularmente probable» (≈34 mg/dL según la ESCMID y Mensa); cultivo que desciende «a un 10‑20 %» con antibiótico previo (ESCMID: «un 10‑20 %»); el 95 % con dos elementos «de la tríada» (en el estudio que cita, dos de cuatro síntomas).</em></li>
+<li data-source-index="237"><em>Cloxacilina: discrepancia posológica entre la tabla SEN y la ficha técnica de Anaclosil, sin errata editorial demostrada (§6.6).</em></li>
+</ul>
+<ol start="2">
+<li data-source-index="238">Carod Artal FJ. Infecciones víricas. En: Manual del residente de neurología. Ediciones SEN; 2025. p. 643‑57.</li>
+</ol>
+<p data-source-index="239"><em><strong>Nivel 1.</strong></em> <em>Aporta el perfil de LCR de las infecciones víricas, la indicación de aciclovir empírico ante sospecha de encefalitis y las limitaciones de la PCR inicial.</em></p>
+<ol start="3">
+<li data-source-index="240">Mensa J, Soriano A. Guía de terapéutica antimicrobiana 2026. 36.ª ed. Barcelona: Antares; 2026.</li>
+</ol>
+<p data-source-index="241"><em><strong>Nivel 2.</strong></em><em> </em><em>Completa el inicio del antibiótico en 30 min, la dosis de dexametasona, la vasculopatía retardada, la HTIC, la hidrocefalia, las crisis, los anticoagulantes, la fiebre, el foco ORL, la erradicación del meningococo y las secuelas. Su pauta para el inmunodeprimido, sus duraciones y su umbral de glucorraquia figuran como discrepancias.</em></p>
+<ol start="4">
+<li data-source-index="242">van de Beek D, Cabellos C, Dzupova O, Esposito S, Klein M, Kloek AT, et al. ESCMID guideline: diagnosis and treatment of acute bacterial meningitis. Clin Microbiol Infect. 2016;22 Suppl 3:S37‑62. <a href="https://doi.org/10.1016/j.cmi.2016.01.007"><u>doi:10.1016/j.cmi.2016.01.007</u></a></li>
+</ol>
+<p data-source-index="243"><em><strong>Nivel 3: complementa lo que la SEN y Mensa no concretan.</strong></em> <em>Guía europea del grupo de estudio de infecciones cerebrales de la ESCMID, con un coautor español (Hospital de Bellvitge). Hace revisión sistemática de la literatura (1966‑2014) y gradúa la evidencia (niveles 1‑3) y las recomendaciones (grados A-D); no usa GRADE. Aporta:</em></p>
+<ul>
+<li data-source-index="244"><em>Ecología europea: etiología del adulto y sensibilidad disminuida del neumococo a penicilina del 20‑50 % en España (ECDC 2011).</em></li>
+<li data-source-index="245"><em>Rendimiento de la clínica y de las pruebas: tríada, signos meníngeos, petequias, hemocultivos, Gram, cultivo, PCR, lactato y látex.</em></li>
+<li data-source-index="246"><em>Criterios de TC antes de la PL y antibiótico en &lt;1 h (grado A).</em></li>
+<li data-source-index="247"><em>Pauta empírica (vancomicina o rifampicina; ampicilina si &gt;50 años), tratamiento dirigido (sus puntos de corte históricos se distinguen de EUCAST 2026) y duración (≥14 días sin germen; no pautas cortas).</em></li>
+<li data-source-index="248"><em>Dexametasona: pauta, hasta 4 h después del antibiótico y mantenerla en neumococo o Hib. Resume la revisión Cochrane de corticoides y un metaanálisis de datos individuales.</em></li>
+<li data-source-index="249"><em>Adyuvantes contraindicados o no recomendados (glicerol, hipotermia, manitol, antiepilépticos profilácticos).</em></li>
+<li data-source-index="250"><em>Complicaciones del adulto con su frecuencia, profilaxis de contactos (resume la Cochrane de profilaxis), vacunación, audiometría y seguimiento cognitivo.</em></li>
+</ul>
+<ol start="5">
+<li data-source-index="251">National Institute for Health and Care Excellence. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management. Londres: NICE; 19 mar 2024. (NICE guideline; NG240). Disponible en: <a href="https://www.nice.org.uk/guidance/ng240"><u>https://www.nice.org.uk/guidance/ng240</u></a></li>
+</ol>
+<p data-source-index="252"><em><strong>Nivel 4; metodología GRADE.</strong></em> <em>Se cita con el número de cada recomendación. Aporta:</em></p>
+<ul>
+<li data-source-index="253"><em>Las presentaciones atípicas y las causas alternativas.</em></li>
+<li data-source-index="254"><em>Los tiempos: antibiótico en &lt;1 h.</em></li>
+<li data-source-index="255"><em>Las contraindicaciones de la PL, las pruebas en sangre (PCR de meningococo y neumococo, VIH en todos los adultos, frotis faríngeo) y la disponibilidad del LCR en &lt;4 h.</em></li>
+<li data-source-index="256"><em>La duración por germen cuando la SEN y la ESCMID no la fijan </em><em>(estreptococo del grupo B)</em><em> y la definición de alergia grave.</em></li>
+<li data-source-index="257"><em>La dexametasona (ventana de 12 h; no en la enfermedad meningocócica) y el soporte: líquidos sin restricción, osmóticos solo temporales, monitorización de la PIC.</em></li>
+<li data-source-index="258"><em>La preparación del alta: audiometría en 4 semanas, revisión a las 4‑6 semanas, meningitis recurrente.</em></li>
+<li data-source-index="259"><em>Su apartado de justificaciones resume la evidencia revisada. </em><em><strong>No incluye vancomicina empírica</strong></em><em>: en ese punto no es aplicable a España.</em></li>
+</ul>
+<ol start="6">
+<li data-source-index="260">Julián Jiménez A, Parejo Míguez R, López Ramos I. Meningitis. En: Julián Jiménez A, coordinador. Manejo de infecciones en urgencias. Madrid: Edicomplet-SEMES; 2012. p. 145‑57.</li>
+</ol>
+<p data-source-index="261"><em><strong>Nivel 5: solo se cita donde es la única fuente.</strong></em> <em>Aporta:</em></p>
+<ul>
+<li data-source-index="262"><em>Incidencia de MBA en España (4‑8/100.000) y clasificación por el curso (aguda y subaguda).</em></li>
+<li data-source-index="263"><em>Exploración inicial, presentación atípica en el neutropénico, radiografía de tórax y valores normales del LCR.</em></li>
+<li data-source-index="264"><em>Criterios de ingreso, UCI y observación, también tras la PL.</em></li>
+<li data-source-index="265"><em>Aviso a Salud Pública, definición de los contactos y dosis de rifampicina para Hib.</em></li>
+<li data-source-index="266"><em>Monitorización, MBA decapitada y corticoides en el shock con insuficiencia suprarrenal.</em></li>
+<li data-source-index="267"><em>Desactualizado en: TC a valorar en todos los &gt;50 años, no dar dexametasona si ya hay antibiótico y rifampicina añadida a la vancomicina si se da dexametasona.</em></li>
+<li data-source-index="268"><em>En aislamiento y quimioprofilaxis, aplicar las precisiones del texto sobre Hib y embarazo. La selección de convivientes para profilaxis de Hib y las diferencias sobre rifampicina en embarazadas se explicitan como criterios y discrepancias entre fuentes.</em></li>
+</ul>
+<p data-source-index="269"><strong>Fuentes complementarias para las precisiones clínicas</strong></p>
+<ol start="7">
+<li data-source-index="270">European Committee on Antimicrobial Susceptibility Testing. Breakpoint tables for interpretation of MICs and zone diameters. Version 16.1. EUCAST; 2026. p. 4, 21–23 y 49–50. <a href="https://www.eucast.org/fileadmin/eucast/pdf/breakpoints/v_16.1_Breakpoint_Tables.pdf"><u>Fuente original</u></a></li>
+<li data-source-index="271">Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Anaclosil (cloxacilina). CIMA; revisión de agosto de 2024. Secciones 4.1–4.2. <a href="https://cima.aemps.es/cima/dochtml/ft/55419/FT_55419.html"><u>Fuente original</u></a></li>
+<li data-source-index="272">Centers for Disease Control and Prevention. Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions. Guideline for Isolation Precautions. Filas de meningitis por meningococo y Hib. Consultado el 7 de octubre de 2026. <a href="https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"><u>Fuente original</u></a></li>
+<li data-source-index="273">Centers for Disease Control and Prevention. Chapter 8: Meningococcal Disease. Manual for the Surveillance of Vaccine-Preventable Diseases. 2024. Tabla de quimioprofilaxis. <a href="https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"><u>Fuente original</u></a></li>
+<li data-source-index="274">Centers for Disease Control and Prevention. Chapter 2: Haemophilus influenzae invasive disease. Manual for the Surveillance of Vaccine-Preventable Diseases. 2024. Chemoprophylaxis, Index Patients y Household Contacts. <a href="https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-2-haemophilus-influenzae.html"><u>Fuente original</u></a></li>
+<li data-source-index="275">Brink M, Welinder-Olsson C, Hagberg L. Time window for positive cerebrospinal fluid broad-range bacterial PCR and Streptococcus pneumoniae immunochromatographic test in acute bacterial meningitis. Infect Dis (Lond). 2015;47(12):869–77. doi:10.3109/23744235.2015.1078907. <a href="https://pubmed.ncbi.nlm.nih.gov/26305587/"><u>Fuente original</u></a></li>
+<li data-source-index="276">Deliran SS, Brouwer MC, Coutinho JM, van de Beek D. Bacterial meningitis complicated by cerebral venous thrombosis. Eur Stroke J. 2020;5(4):394–401. doi:10.1177/2396987320971112. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7856580/"><u>Fuente original</u></a></li>
+<li data-source-index="277">Brouwer MC, McIntyre P, Prasad K, van de Beek D. Corticosteroids for acute bacterial meningitis. Cochrane Database Syst Rev. 2015;2015(9):CD004405. doi:10.1002/14651858.CD004405.pub5. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/"><u>Fuente original</u></a></li>
+<li data-source-index="278">Comunidad de Madrid. Calendario de vacunación e inmunización para toda la vida 2026. Madrid: Dirección General de Salud Pública; 2026. p. 20–21, tablas 4–5. <a href="https://gestiona3.madrid.org/bvirtual/BVCM051747.pdf"><u>Fuente original</u></a></li>
+</ol>
+</section></div>
+        <div class="end-note"><p>Edición web del documento <strong>0.5.1</strong>. Se conserva el texto del Word, incluidas sus referencias, discrepancias y limitaciones.</p><a class="button" href="entregables/Meningitis_bacteriana_aguda_0.5.1.docx" download>Consultar el Word original<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap footer"><div><span class="footer-title">SNC /</span> Juan Arenas <span> Meningitis bacteriana aguda del adulto · 0.5.1</span></div><a href="#inicio">Volver al inicio<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg></a></footer>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <div class="search-top"><h2 id="search-title">Buscar en el documento</h2><button class="icon-button" id="close-search" type="button" aria-label="Cerrar búsqueda"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="search-field"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="search-input">Texto que buscar</label><input id="search-input" type="search" placeholder="Prueba «dexametasona» o «LCR»" autocomplete="off" spellcheck="false"></div>
+    <p class="search-help" id="search-status" role="status" aria-live="polite">Escribe al menos 2 caracteres. La búsqueda ignora los acentos.</p>
+    <ol class="search-results" id="search-results" aria-label="Resultados de búsqueda"></ol>
+  </dialog>
+  <!-- Fuente: Meningitis_bacteriana_aguda_0.5.1.docx · SHA-256: 71dc6d7305ecf4cbef4a7e7421127238b433e8d6c30ee468d23b9445da1bfad7 -->
+  <script>
+    (() => {
+      'use strict';
+      const tocLinks = [...document.querySelectorAll('#toc a')];
+      const chapters = [...document.querySelectorAll('.chapter')];
+      const chapterSelect = document.getElementById('chapter-select');
+      const progress = document.getElementById('progress');
+      const mobileIndex = document.getElementById('mobile-index');
+      tocLinks.forEach(link => {
+        const option = document.createElement('option');
+        option.value = link.hash;
+        option.textContent = `${link.querySelector('.toc-number').textContent} · ${link.lastElementChild.textContent}`;
+        chapterSelect.append(option);
+      });
+      mobileIndex.hidden = false;
+      chapterSelect.addEventListener('change', () => {
+        if (chapterSelect.value) location.hash = chapterSelect.value;
+      });
+      let ticking = false;
+      function updateReadingPosition() {
+        const end = document.documentElement.scrollHeight - innerHeight;
+        progress.style.transform = `scaleX(${end > 0 ? Math.min(1, Math.max(0, scrollY / end)) : 0})`;
+        const offset = innerWidth <= 760 ? 205 : 135;
+        let current = null;
+        for (const chapter of chapters) {
+          if (chapter.getBoundingClientRect().top <= offset) current = chapter;
+          else break;
+        }
+        tocLinks.forEach(link => {
+          if (current && link.hash === `#${current.id}`) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        });
+        if (document.activeElement !== chapterSelect) chapterSelect.value = current ? `#${current.id}` : '';
+        ticking = false;
+      }
+      function scheduleReadingPosition() {
+        if (!ticking) { requestAnimationFrame(updateReadingPosition); ticking = true; }
+      }
+      addEventListener('scroll', scheduleReadingPosition, { passive: true });
+      addEventListener('resize', scheduleReadingPosition);
+      updateReadingPosition();
+
+      const dialog = document.getElementById('search-dialog');
+      const input = document.getElementById('search-input');
+      const results = document.getElementById('search-results');
+      const status = document.getElementById('search-status');
+      const openButton = document.getElementById('open-search');
+      const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
+      const index = [...document.querySelectorAll('#source-intro p, #clinical-content p, #clinical-content li, #clinical-content h2, #clinical-content h3, #clinical-content h4')]
+        .filter(node => !node.querySelector('p, li'))
+        .map((node, number) => {
+          if (!node.id) node.id = `texto-${number}`;
+          const text = node.textContent.replace(/\s+/g, ' ').trim();
+          const title = node.closest('.chapter')?.querySelector('h2').textContent || 'Fuentes y alcance de esta revisión';
+          return { node, text, title, normalized: normalize(text) };
+        });
+      function openSearch() {
+        if (!dialog.open) dialog.showModal();
+        document.body.style.overflow = 'hidden';
+        input.focus();
+      }
+      function closeSearch() { dialog.close(); }
+      openButton.hidden = false;
+      openButton.addEventListener('click', openSearch);
+      document.getElementById('close-search').addEventListener('click', closeSearch);
+      dialog.addEventListener('close', () => { document.body.style.overflow = ''; });
+      dialog.addEventListener('click', event => {
+        const rect = dialog.getBoundingClientRect();
+        if (event.target === dialog && (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom)) closeSearch();
+      });
+      if (/Mac|iPhone|iPad/.test(navigator.platform)) document.getElementById('search-shortcut').textContent = '⌘ K';
+      addEventListener('keydown', event => {
+        if (event.key === 'Escape' && dialog.open) {
+          event.preventDefault();
+          closeSearch();
+          return;
+        }
+        if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+          event.preventDefault();
+          if (dialog.open) closeSearch(); else openSearch();
+        }
+      });
+      input.addEventListener('input', () => {
+        const query = normalize(input.value.trim());
+        results.replaceChildren();
+        if (query.length < 2) {
+          status.textContent = 'Escribe al menos 2 caracteres. La búsqueda ignora los acentos.';
+          return;
+        }
+        const matches = index.filter(item => item.normalized.includes(query));
+        status.textContent = matches.length ? `${matches.length} coincidencia${matches.length === 1 ? '' : 's'}${matches.length > 30 ? ' · Se muestran las primeras 30' : ''}.` : 'Sin resultados. Prueba con otro término.';
+        matches.slice(0, 30).forEach(item => {
+          const li = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = `#${item.node.id}`;
+          link.className = 'search-hit';
+          const title = document.createElement('strong');
+          title.textContent = item.title;
+          const position = item.normalized.indexOf(query);
+          const start = Math.max(0, position - 65);
+          const end = Math.min(item.text.length, position + query.length + 130);
+          const excerpt = document.createElement('span');
+          excerpt.append((start ? '… ' : '') + item.text.slice(start, position));
+          const mark = document.createElement('mark');
+          mark.textContent = item.text.slice(position, position + query.length);
+          excerpt.append(mark, item.text.slice(position + query.length, end) + (end < item.text.length ? ' …' : ''));
+          link.append(title, excerpt);
+          link.addEventListener('click', event => {
+            event.preventDefault();
+            closeSearch();
+            const details = item.node.closest('details');
+            if (details) details.open = true;
+            history.replaceState(null, '', link.hash);
+            item.node.style.scrollMarginTop = innerWidth <= 760 ? '195px' : '105px';
+            item.node.setAttribute('tabindex', '-1');
+            item.node.focus({ preventScroll: true });
+            item.node.scrollIntoView({ block: 'start' });
+            item.node.classList.remove('search-target');
+            requestAnimationFrame(() => item.node.classList.add('search-target'));
+          });
+          li.append(link);
+          results.append(li);
+        });
+      });
+      const printButton = document.getElementById('print-button');
+      printButton.hidden = false;
+      printButton.addEventListener('click', () => window.print());
+      const sourceIntro = document.getElementById('source-intro');
+      let previousSourceOpen = false;
+      addEventListener('beforeprint', () => { previousSourceOpen = sourceIntro.open; sourceIntro.open = true; });
+      addEventListener('afterprint', () => { sourceIntro.open = previousSourceOpen; });
+    })();
+  </script>
+</body>
+</html>
